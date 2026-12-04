@@ -1343,7 +1343,24 @@ html:not(.js) .sv-progress { display: none; }
   cursor: pointer;
 }
 .area-row:focus-visible { outline: 2px solid var(--shu); outline-offset: -2px; }
-.area-row:first-child { border-top: 1px solid var(--line-on-ink); }
+.area-list > .area-row:first-child { border-top: 1px solid var(--line-on-ink); }
+.area-resident {
+  display: grid;
+  border-bottom: 1px solid var(--line-on-ink);
+}
+.area-resident .area-row { border-bottom: 0; }
+.area-resident-link {
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0 6px 8px;
+  padding: 4px 10px;
+  border: 1px solid rgba(226, 90, 66, 0.5);
+  color: var(--washi);
+  font-size: 12px;
+}
+.area-resident-link:hover { border-color: var(--shu-ink); }
 .area-jp {
   grid-area: jp;
   font-family: var(--f-mincho);
