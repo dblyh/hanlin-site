@@ -1305,6 +1305,22 @@ html:not(.js) .sv-progress { display: none; }
   border-top: 1px solid var(--line-on-ink);
 }
 .site-property-list article p { color: var(--mist); white-space: pre-line; overflow-wrap: anywhere; }
+.site-property-photos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  max-width: 30rem;
+  margin: 12px 0;
+}
+.site-property-photos li:first-child { grid-column: 1 / -1; }
+.site-property-photos a {
+  display: block;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--line-on-ink);
+  background: var(--ink-900);
+}
+.site-property-photos a:hover { border-color: var(--kin); }
+.site-property-photos img { width: 100%; height: 100%; object-fit: contain; }
 .site-property-inquiry { color: var(--kin); text-decoration: underline; text-underline-offset: 3px; }
 .site-hours-notice { margin-top: 10px; color: var(--kin); font-size: 13px; white-space: pre-line; }
 .hours-day .hours-time { font-variant-numeric: tabular-nums; line-height: 1.25; }

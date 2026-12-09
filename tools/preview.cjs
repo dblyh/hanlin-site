@@ -10,7 +10,9 @@ const types = {
   ".js": "text/javascript",
   ".json": "application/json",
   ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
   ".png": "image/png",
+  ".webp": "image/webp",
 };
 
 createServer(async (request, response) => {

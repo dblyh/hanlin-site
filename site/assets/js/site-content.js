@@ -6,8 +6,49 @@ const copy = {
   "zh-Hans": ["招租中 — NOW LEASING", "暂停招租", "屋顶空间（此花区）", "目前没有公开物件。", "询问这个物件", "电话接听时间", "休"],
 };
 const weekdays = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
+const photoFolder = "/site/assets/img/properties/";
+const photoLabels = {
+  ja: ["写真", "新しいタブで開く"],
+  "zh-Hant": ["照片", "在新分頁開啟"],
+  "zh-Hans": ["照片", "在新标签页打开"],
+};
 let propertyData;
 let hoursData;
+
+function propertyGallery(entry, lang) {
+  if (!Array.isArray(entry.photos)) return null;
+  const urls = new Set();
+  for (const path of entry.photos) {
+    if (typeof path !== "string" || !path.startsWith(photoFolder)) continue;
+    const url = new URL(path, location.href);
+    if (url.origin === location.origin && url.pathname.startsWith(photoFolder) &&
+        /\.(?:jpe?g|png|webp)$/i.test(url.pathname) && !url.search && !url.hash) {
+      urls.add(url.href);
+    }
+  }
+  if (!urls.size) return null;
+  const [photo, opensInNewTab] = photoLabels[lang] ?? photoLabels.ja;
+  const gallery = make("ul", null, "site-property-photos");
+  for (const [index, url] of [...urls].slice(0, 8).entries()) {
+    const item = make("li");
+    const link = make("a");
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.lang = lang;
+    const label = `${entry.title} ${photo} ${index + 1}`;
+    link.setAttribute("aria-label", `${label} (${opensInNewTab})`);
+    const image = make("img");
+    image.alt = label;
+    image.loading = "lazy";
+    image.decoding = "async";
+    image.src = url;
+    link.append(image);
+    item.append(link);
+    gallery.append(item);
+  }
+  return gallery;
+}
 
 function showProperties(data, lang, words) {
   const featured = document.querySelector("[data-featured-property]");
@@ -32,6 +73,8 @@ function showProperties(data, lang, words) {
     const details = [entry.location, entry.price].filter(Boolean).join(" / ");
     if (details) item.append(make("p", details));
     if (entry.description) item.append(make("p", entry.description));
+    const gallery = propertyGallery(entry, lang);
+    if (gallery) item.append(gallery);
     const inquiry = make("a", words[4], "site-property-inquiry");
     inquiry.lang = lang;
     inquiry.href = "#contact";

@@ -1,3 +1,12 @@
+media:
+  - name: property-photos
+    label: 物件写真
+    input: site/assets/img/properties
+    output: /site/assets/img/properties
+    extensions: [jpg, jpeg, png, webp]
+    maxsize: 3MB
+    rename: safe
+
 content:
   - name: company
     label: 会社概要
@@ -85,6 +94,12 @@ content:
           - { name: location, label: 所在地, type: string }
           - { name: price, label: 賃料・価格, type: string }
           - { name: description, label: 物件の説明, type: text }
+          - name: photos
+            label: 物件写真
+            type: image
+            description: "先頭が表紙になります。公開してよい写真のみ追加してください。"
+            list: { max: 8 }
+            options: { media: property-photos }
           - { name: published, label: サイトに表示, type: boolean, default: false }
   - name: hours
     label: 営業時間・休業案内
