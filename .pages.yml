@@ -6,6 +6,13 @@ media:
     extensions: [jpg, jpeg, png, webp]
     maxsize: 3MB
     rename: safe
+  - name: resident-pdfs
+    label: 入居者向け添付PDF（公開用）
+    input: residents/attachments
+    output: /residents/attachments
+    extensions: [pdf]
+    maxsize: 10MB
+    rename: safe
 
 content:
   - name: company
@@ -67,6 +74,31 @@ content:
           - { name: body, label: 本文, type: text, required: true }
           - { name: businessAreas, label: 事業分野（任意）, type: string, list: true }
           - { name: published, label: サイトに表示, type: boolean, default: false }
+  - name: resident-notices
+    label: 入居者向けお知らせ
+    type: file
+    path: content/resident-notices.json
+    operations: false
+    fields:
+      - name: entries
+        label: 入居者向けお知らせ一覧
+        description: "本文・PDFとも公開用です。氏名・部屋番号・契約内容などの個人情報は入力・添付しないでください。"
+        type: object
+        list: true
+        fields:
+          - { name: title, label: 見出し, type: string, required: true }
+          - name: date
+            label: 掲載日（任意）
+            type: date
+            default: ""
+            options: { format: yyyy-MM-dd }
+          - { name: body, label: 本文（任意）, type: text }
+          - name: attachment
+            label: 添付PDF（公開用・任意）
+            type: file
+            options: { media: resident-pdfs, extensions: [pdf] }
+          - { name: legacyPage, label: 既存のWeb版, type: string, readonly: true }
+          - { name: published, label: 入居者ページに表示, type: boolean, default: false }
   - name: properties
     label: 物件情報
     type: file

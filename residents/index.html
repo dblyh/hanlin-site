@@ -7,7 +7,7 @@
   <title>入居者様専用ページ｜翰林斉家株式会社</title>
   <link rel="stylesheet" href="../site/assets/css/style.css" />
   <link rel="stylesheet" href="residents.css" />
-  <script src="residents.js" defer></script>
+  <script src="residents.js" type="module"></script>
 </head>
 <body>
   <main class="residents">
@@ -27,10 +27,9 @@
 
     <section id="resident-notices" hidden aria-labelledby="notices-title">
       <h2 id="notices-title" tabindex="-1">入居者様へのお知らせ</h2>
-      <ul class="residents-notices">
-        <li><a href="notices/year-end-safety.html" target="_blank" rel="noopener">年末年始を安心・安全に過ごすために<span aria-hidden="true">↗</span><span class="residents-sr">（新しいタブで開きます）</span></a></li>
-        <li><a href="notices/iwamoto-living.html" target="_blank" rel="noopener">岩本マンション 生活のお知らせ<span aria-hidden="true">↗</span><span class="residents-sr">（新しいタブで開きます）</span></a></li>
-      </ul>
+      <p class="residents-status" id="notice-status" role="status"></p>
+      <button class="residents-retry" id="notice-retry" type="button" hidden>再試行</button>
+      <ul class="residents-notices" id="notice-list" hidden></ul>
     </section>
   </main>
 </body>

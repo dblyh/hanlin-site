@@ -41,14 +41,21 @@
 .residents-form button:hover { border-color: var(--washi); }
 
 .residents-notices { margin-top: 12px; border-top: 1px solid var(--line-on-ink); }
+.residents-notices > li { padding: 14px 0; border-bottom: 1px solid var(--line-on-ink); }
+.residents-notices h3 { font-size: 16px; font-weight: 500; overflow-wrap: anywhere; }
+.residents-notices time { color: var(--mist); font-size: 13px; }
 .residents-notices a {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 12px;
-  padding: 14px 0;
-  border-bottom: 1px solid var(--line-on-ink);
+  overflow-wrap: anywhere;
 }
+.residents-notices li > a { margin-top: 8px; }
 .residents-notices a:hover { text-decoration: underline; }
-.residents-notices a span { color: var(--shu-ink); }
+.residents-link-icon { color: var(--shu-ink); }
+.residents-notice-body { margin-top: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.residents-status { margin-top: 8px; color: var(--mist); }
+.residents-status:empty { display: none; }
+.residents-retry { margin-top: 8px; min-height: 44px; padding: 4px 14px; border: 1px solid var(--line-on-ink); }
 .residents-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
