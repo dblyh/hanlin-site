@@ -274,22 +274,6 @@ body.is-locked { overflow: hidden; }
 .nav.is-hidden { transform: translateY(-100%); }
 
 .nav-brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
-.brand-logo {
-  display: flex;
-  align-items: center;
-  width: clamp(86px, 9vw, 122px);
-  height: 40px;
-  padding: 4px 8px;
-  border-radius: 2px;
-  background: rgba(242, 237, 227, 0.94);
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
-  flex: 0 0 auto;
-}
-.brand-logo img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
 .seal {
   display: grid;
   place-items: center;
@@ -319,7 +303,7 @@ body.is-locked { overflow: hidden; }
   font-size: 13px;
   letter-spacing: 0.12em;
 }
-.nav-links a { position: relative; padding: 6px 2px; opacity: 0.82; transition: opacity 0.3s; }
+.nav-links a { position: relative; padding: 6px 2px; opacity: 0.82; white-space: nowrap; transition: opacity 0.3s; }
 .nav-links a i {
   font-family: var(--f-en);
   font-style: italic;
@@ -421,7 +405,7 @@ body.is-locked { overflow: hidden; }
   color: var(--washi);
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   padding: 96px var(--pad-x) calc(32px + env(safe-area-inset-bottom, 0px));
   overflow-y: auto;
   clip-path: inset(0 0 100% 0);
@@ -433,12 +417,12 @@ body.is-locked { overflow: hidden; }
   visibility: visible;
   transition: clip-path 0.7s var(--e-inout);
 }
-.mnav nav { display: flex; flex-direction: column; gap: 4px; margin: auto 0; }
+.mnav nav { display: flex; flex-direction: column; gap: 4px; margin: auto 0; flex-shrink: 0; }
 .mnav nav a {
   font-family: var(--f-mincho);
   font-weight: 700;
-  font-size: clamp(30px, 8vw, 56px);
-  padding: 10px 0;
+  font-size: 29px;
+  padding: 7px 0;
   border-bottom: 1px solid var(--line-on-ink);
   display: flex;
   align-items: baseline;
@@ -683,6 +667,7 @@ body.is-locked { overflow: hidden; }
   position: relative;
   min-height: 100vh;
   min-height: 100svh;
+  padding-top: 96px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -1310,6 +1295,21 @@ html:not(.js) .sv-progress { display: none; }
   letter-spacing: 0.04em;
 }
 .prop-note { margin-top: 18px; font-size: 11.5px; color: var(--mist-dim); letter-spacing: 0.06em; }
+.site-property-list {
+  max-width: var(--max-w);
+  margin: 36px auto 0;
+  padding: 0 var(--pad-x);
+}
+.site-property-list article {
+  padding: 18px 0;
+  border-top: 1px solid var(--line-on-ink);
+}
+.site-property-list article p { color: var(--mist); white-space: pre-line; overflow-wrap: anywhere; }
+.site-property-inquiry { color: var(--kin); text-decoration: underline; text-underline-offset: 3px; }
+.site-hours-notice { margin-top: 10px; color: var(--kin); font-size: 13px; white-space: pre-line; }
+.hours-day .hours-time { font-variant-numeric: tabular-nums; line-height: 1.25; }
+.prop-grid[hidden], .num-list [hidden], .site-property-list[hidden] { display: none; }
+[data-featured-property].is-paused .prop-badge-dot { background: var(--mist-dim); animation: none; }
 .property .btn--washi { margin-top: 30px; border-color: rgba(242, 237, 227, 0.4); }
 
 /* ============================================================
@@ -1712,6 +1712,13 @@ a.c-value:hover::after { transform: scaleX(1); transform-origin: 0 0; }
 /* ============================================================
    RESPONSIVE
    ============================================================ */
+@media (min-width: 1101px) and (max-width: 1340px) {
+  .nav { gap: 18px; }
+  .nav-links { gap: 12px; letter-spacing: 0; }
+  .nav-side { gap: 12px; }
+  .nav-clock { display: none; }
+}
+
 @media (max-width: 1100px) {
   .nav-links { display: none; }
   .nav-burger { display: flex; }
@@ -1745,7 +1752,6 @@ a.c-value:hover::after { transform: scaleX(1); transform-origin: 0 0; }
 @media (max-width: 480px) {
   .hero-title { font-size: min(9.3vw, 40px); }
   .nav-brand-text b { font-size: 13px; white-space: nowrap; }
-  .brand-logo { width: 78px; height: 34px; padding: 3px 6px; }
   .seal--mini { width: 34px; height: 34px; }
   .seal--mini svg { width: 26px; height: 26px; }
 }

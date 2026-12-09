@@ -50,9 +50,6 @@
   <!-- ==================== NAV ==================== -->
   <header class="nav" id="nav" data-theme-now="dark">
     <a class="nav-brand" href="#top" data-cursor="hover">
-      <span class="brand-logo" aria-hidden="true">
-        <img src="/site/assets/img/hanlin-logo.png" alt="" />
-      </span>
       <span class="seal seal--mini" aria-hidden="true">
         <svg viewBox="0 0 64 64" role="img">
           <rect x="2" y="2" width="60" height="60" fill="none" stroke="currentColor" stroke-width="3"/>
@@ -72,7 +69,9 @@
       <a href="#services" data-cursor="hover"><i>02</i>業務</a>
       <a href="#property" data-cursor="hover"><i>03</i>物件</a>
       <a href="#osaka" data-cursor="hover"><i>04</i>大阪</a>
-      <a href="#contact" data-cursor="hover"><i>05</i>連絡</a>
+      <a href="company/index.html#profile" data-company-link data-cursor="hover"><i>05</i>会社概要</a>
+      <a href="company/index.html#history" data-company-link data-cursor="hover"><i>06</i>会社沿革</a>
+      <a href="company/index.html#news" data-company-link data-cursor="hover"><i>07</i>お知らせ</a>
     </nav>
     <div class="nav-side">
       <span class="nav-clock" aria-label="大阪の現在時刻">OSAKA <b id="clock">--:--</b> JST</span>
@@ -94,7 +93,9 @@
       <a href="#services" style="--i:1"><em>〇二</em>業務<i>Services</i></a>
       <a href="#property" style="--i:2"><em>〇三</em>物件<i>Property</i></a>
       <a href="#osaka" style="--i:3"><em>〇四</em>大阪<i>Osaka</i></a>
-      <a href="#contact" style="--i:4"><em>〇五</em>連絡<i>Contact</i></a>
+      <a href="company/index.html#profile" data-company-link style="--i:4"><em>〇五</em>会社概要<i>Profile</i></a>
+      <a href="company/index.html#history" data-company-link style="--i:5"><em>〇六</em>会社沿革<i>History</i></a>
+      <a href="company/index.html#news" data-company-link style="--i:6"><em>〇七</em>お知らせ<i>News</i></a>
     </nav>
     <div class="mnav-foot">
       <a href="tel:0676505103">06-7650-5103</a>
@@ -331,7 +332,7 @@
         <h2 class="section-jp">物件情報</h2>
       </div>
 
-      <div class="prop-grid">
+      <div class="prop-grid" data-featured-property>
         <div class="prop-art" data-reveal aria-hidden="true">
           <!-- Isometric building: Iwamoto Mansion rooftop -->
           <svg viewBox="0 0 520 560" id="propSvg">
@@ -381,7 +382,7 @@
         </div>
 
         <div class="prop-info">
-          <p class="prop-badge" data-reveal><span class="prop-badge-dot" aria-hidden="true"></span>募集中 — NOW LEASING</p>
+          <p class="prop-badge" data-reveal><span class="prop-badge-dot" aria-hidden="true"></span><span data-featured-status>募集中 — NOW LEASING</span></p>
           <h3 class="prop-title rl" data-reveal="lines">
             <span class="rl-line"><span class="rl-inner">岩本マンション</span></span>
             <span class="rl-line"><span class="rl-inner"><span class="nw">屋上スペース</span><span class="nw"><span class="prop-amp">＋</span>外壁広告</span></span></span>
@@ -400,6 +401,8 @@
           <a class="btn btn--washi" href="#contact" data-magnetic data-cursor="hover" data-reveal><span>この物件について聞く</span><i>→</i></a>
         </div>
       </div>
+      <div class="site-property-list" data-property-list hidden></div>
+      <p class="site-property-list" data-property-empty hidden></p>
     </section>
 
     <!-- ==================== OSAKA AREAS ==================== -->
@@ -526,7 +529,7 @@
           <span class="num-big"><b data-count="66017" data-count-pad="5">0</b><i>号</i></span>
           <span class="num-cap">宅建業免許 大阪府知事（1）</span>
         </li>
-        <li data-reveal>
+        <li data-reveal data-featured-stat>
           <span class="num-big"><b data-count="80">0</b><i>㎡</i></span>
           <span class="num-cap">募集中の屋上スペース（此花区）</span>
         </li>
@@ -573,6 +576,7 @@
             <span class="hours-day"><b>金</b><i>11-17</i></span>
             <span class="hours-day"><b>土</b><i>11-17</i></span>
           </div>
+          <p class="site-hours-notice" data-hours-notice hidden></p>
         </div>
         <div class="c-card" data-reveal>
           <span class="c-label">LINE</span>
@@ -659,7 +663,7 @@
             ".services .section-note": "五項工作。每一項都不急躁，穩穩處理。",
             ".osaka .section-note": "從走過、看過的街道開始。",
             ".phil-quote-cap": "— 創業的信念",
-            ".prop-badge": "招租中 — NOW LEASING",
+            "[data-featured-status]": "招租中 — NOW LEASING",
             ".prop-title": "岩本公寓 屋頂空間與外牆廣告",
             ".prop-lead": "大阪市此花區，約80坪的屋頂。靠近天空，也可把建築的一整面外牆作為展示。適合廣告、拍攝與企劃的起點。",
             ".prop-note": "※ 205號室・301號室目前有人入住，暫停募集。空房預定請洽詢。",
@@ -686,12 +690,16 @@
             ".nav-links a:nth-child(2)": "<i>02</i>業務",
             ".nav-links a:nth-child(3)": "<i>03</i>物件",
             ".nav-links a:nth-child(4)": "<i>04</i>大阪",
-            ".nav-links a:nth-child(5)": "<i>05</i>聯絡",
+            ".nav-links a:nth-child(5)": "<i>05</i>公司概要",
+            ".nav-links a:nth-child(6)": "<i>06</i>公司沿革",
+            ".nav-links a:nth-child(7)": "<i>07</i>公告",
             ".mnav nav a:nth-child(1)": "<em>〇一</em>理念<i>Philosophy</i>",
             ".mnav nav a:nth-child(2)": "<em>〇二</em>業務<i>Services</i>",
             ".mnav nav a:nth-child(3)": "<em>〇三</em>物件<i>Property</i>",
             ".mnav nav a:nth-child(4)": "<em>〇四</em>大阪<i>Osaka</i>",
-            ".mnav nav a:nth-child(5)": "<em>〇五</em>聯絡<i>Contact</i>",
+            ".mnav nav a:nth-child(5)": "<em>〇五</em>公司概要<i>Profile</i>",
+            ".mnav nav a:nth-child(6)": "<em>〇六</em>公司沿革<i>History</i>",
+            ".mnav nav a:nth-child(7)": "<em>〇七</em>公告<i>News</i>",
             ".nav-side .btn span": "諮詢",
             ".footer-links a:nth-child(1)": "理念",
             ".footer-links a:nth-child(2)": "業務",
@@ -749,7 +757,7 @@
             ".services .section-note": "五项工作。每一项都不急躁，稳稳处理。",
             ".osaka .section-note": "从走过、看过的街道开始。",
             ".phil-quote-cap": "— 创业的信念",
-            ".prop-badge": "招租中 — NOW LEASING",
+            "[data-featured-status]": "招租中 — NOW LEASING",
             ".prop-title": "岩本公寓 屋顶空间与外墙广告",
             ".prop-lead": "大阪市此花区，约80坪的屋顶。靠近天空，也可把建筑的一整面外墙作为展示。适合广告、拍摄与企划的起点。",
             ".prop-note": "※ 205号室・301号室目前有人入住，暂停募集。空房预定请咨询。",
@@ -776,12 +784,16 @@
             ".nav-links a:nth-child(2)": "<i>02</i>业务",
             ".nav-links a:nth-child(3)": "<i>03</i>物件",
             ".nav-links a:nth-child(4)": "<i>04</i>大阪",
-            ".nav-links a:nth-child(5)": "<i>05</i>联系",
+            ".nav-links a:nth-child(5)": "<i>05</i>公司概要",
+            ".nav-links a:nth-child(6)": "<i>06</i>公司沿革",
+            ".nav-links a:nth-child(7)": "<i>07</i>公告",
             ".mnav nav a:nth-child(1)": "<em>〇一</em>理念<i>Philosophy</i>",
             ".mnav nav a:nth-child(2)": "<em>〇二</em>业务<i>Services</i>",
             ".mnav nav a:nth-child(3)": "<em>〇三</em>物件<i>Property</i>",
             ".mnav nav a:nth-child(4)": "<em>〇四</em>大阪<i>Osaka</i>",
-            ".mnav nav a:nth-child(5)": "<em>〇五</em>联系<i>Contact</i>",
+            ".mnav nav a:nth-child(5)": "<em>〇五</em>公司概要<i>Profile</i>",
+            ".mnav nav a:nth-child(6)": "<em>〇六</em>公司沿革<i>History</i>",
+            ".mnav nav a:nth-child(7)": "<em>〇七</em>公告<i>News</i>",
             ".nav-side .btn span": "咨询",
             ".footer-links a:nth-child(1)": "理念",
             ".footer-links a:nth-child(2)": "业务",
@@ -885,12 +897,20 @@
           button.classList.toggle("is-active", active);
           button.setAttribute("aria-pressed", String(active));
         });
+        document.querySelectorAll("[data-company-link]").forEach((link) => {
+          const url = new URL(link.href);
+          url.searchParams.set("lang", lang);
+          link.href = url.href;
+        });
+        document.dispatchEvent(new Event("site-language-change"));
       };
 
       document.querySelectorAll("[data-lang-button]").forEach((button) => {
         button.setAttribute("aria-pressed", "false");
         button.addEventListener("click", () => applyLanguage(button.dataset.langButton));
       });
+      const requestedLanguage = new URLSearchParams(location.search).get("lang");
+      if (requestedLanguage === "zh-Hant" || requestedLanguage === "zh-Hans") applyLanguage(requestedLanguage);
     })();
   </script>
   <script>
@@ -996,5 +1016,6 @@
   </script>
   <script type="module" src="/site/assets/js/city.js"></script>
   <script type="module" src="/site/assets/js/main.js"></script>
+  <script type="module" src="site/assets/js/site-content.js"></script>
 </body>
 </html>

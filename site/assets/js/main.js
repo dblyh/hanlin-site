@@ -336,7 +336,7 @@ if (mqFine.matches && !mqReduce.matches) {
     addEventListener("keydown", (e) => {
       if (e.key === "Escape" && isOpen()) toggle(false);
       if (e.key === "Tab" && isOpen()) {
-        const items = [burger, ...mnav.querySelectorAll("a")];
+        const items = [burger, ...mnav.querySelectorAll("a, button")];
         const first = items[0];
         const last = items[items.length - 1];
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
@@ -383,6 +383,7 @@ function measure() {
 }
 addEventListener("resize", measure);
 addEventListener("load", measure);
+document.addEventListener("site-content-change", measure);
 document.fonts?.ready?.then(measure);
 [mqMobile, mqShort, mqReduce].forEach((mq) => mq.addEventListener("change", measure));
 

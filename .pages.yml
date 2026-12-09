@@ -1,0 +1,102 @@
+content:
+  - name: company
+    label: 会社概要
+    type: file
+    path: content/company.json
+    operations: false
+    fields:
+      - { name: name, label: 商号, type: string, required: true }
+      - { name: englishName, label: 英文表記, type: string }
+      - name: established
+        label: 設立日
+        type: date
+        options: { format: yyyy-MM-dd }
+      - { name: capital, label: 資本金（円）, type: number }
+      - { name: representative, label: 代表者, type: string }
+      - { name: address, label: 本店所在地, type: string }
+      - { name: license, label: 宅地建物取引業免許, type: string }
+      - name: licenseDate
+        label: 免許取得日
+        type: date
+        options: { format: yyyy-MM-dd }
+      - { name: association, label: 所属団体, type: string }
+      - { name: guarantee, label: 保証協会, type: string }
+      - { name: business, label: 主な事業内容, type: text }
+      - { name: phone, label: TEL・FAX, type: string }
+      - { name: email, label: メールアドレス, type: string }
+      - { name: languages, label: 対応言語, type: string }
+  - name: history
+    label: 会社沿革
+    type: file
+    path: content/history.json
+    operations: false
+    fields:
+      - name: entries
+        label: 沿革
+        type: object
+        list: true
+        fields:
+          - { name: month, label: 年月, type: string, description: "YYYY-MM（例：2026-12）", required: true }
+          - { name: description, label: 出来事, type: string, required: true }
+  - name: news
+    label: お知らせ
+    type: file
+    path: content/news.json
+    operations: false
+    fields:
+      - name: entries
+        label: お知らせ一覧
+        type: object
+        list: true
+        fields:
+          - { name: title, label: 見出し, type: string, required: true }
+          - name: date
+            label: 掲載日
+            type: date
+            required: true
+            options: { format: yyyy-MM-dd }
+          - { name: body, label: 本文, type: text, required: true }
+          - { name: businessAreas, label: 事業分野（任意）, type: string, list: true }
+          - { name: published, label: サイトに表示, type: boolean, default: false }
+  - name: properties
+    label: 物件情報
+    type: file
+    path: content/properties.json
+    operations: false
+    fields:
+      - name: featuredStatus
+        label: 岩本マンション・屋上スペースの募集状態
+        type: select
+        required: true
+        options:
+          values:
+            - { value: open, label: 募集中 }
+            - { value: paused, label: 募集停止中 }
+            - { value: hidden, label: サイトに表示しない }
+      - { name: featuredNote, label: 岩本マンションの補足, type: text }
+      - { name: featuredNoteHant, label: 補足（繁体字・任意）, type: text }
+      - { name: featuredNoteHans, label: 補足（簡体字・任意）, type: text }
+      - name: entries
+        label: その他の物件
+        type: object
+        list: true
+        fields:
+          - { name: title, label: 物件名, type: string, required: true }
+          - { name: location, label: 所在地, type: string }
+          - { name: price, label: 賃料・価格, type: string }
+          - { name: description, label: 物件の説明, type: text }
+          - { name: published, label: サイトに表示, type: boolean, default: false }
+  - name: hours
+    label: 営業時間・休業案内
+    type: file
+    path: content/hours.json
+    operations: false
+    fields:
+      - { name: sun, label: 日曜, type: string, description: "11:00-17:00 の形式。空欄は休業。" }
+      - { name: mon, label: 月曜, type: string, description: "11:00-17:00 の形式。空欄は休業。" }
+      - { name: tue, label: 火曜, type: string, description: "11:00-17:00 の形式。空欄は休業。" }
+      - { name: wed, label: 水曜, type: string, description: "11:00-17:00 の形式。空欄は休業。" }
+      - { name: thu, label: 木曜, type: string, description: "11:00-17:00 の形式。空欄は休業。" }
+      - { name: fri, label: 金曜, type: string, description: "11:00-17:00 の形式。空欄は休業。" }
+      - { name: sat, label: 土曜, type: string, description: "11:00-17:00 の形式。空欄は休業。" }
+      - { name: notice, label: 臨時休業などのお知らせ, type: text, description: "公開する案内のみ入力。不要になったら空欄に戻します。" }
