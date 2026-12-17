@@ -1,0 +1,12 @@
+{
+  "name": "翰林斉家株式会社",
+  "short_name": "翰林斉家",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F4EFE6",
+  "theme_color": "#1F3557",
+  "icons": [
+    { "src": "/site/assets/img/brand/apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/site/assets/img/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

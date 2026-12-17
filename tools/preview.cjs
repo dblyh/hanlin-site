@@ -14,6 +14,12 @@ const types = {
   ".png": "image/png",
   ".pdf": "application/pdf",
   ".webp": "image/webp",
+  ".svg": "image/svg+xml",
+  ".ico": "image/x-icon",
+  ".mp4": "video/mp4",
+  ".webmanifest": "application/manifest+json",
+  ".xml": "application/xml",
+  ".txt": "text/plain; charset=utf-8",
 };
 
 createServer(async (request, response) => {
@@ -27,6 +33,9 @@ createServer(async (request, response) => {
     response.writeHead(200, { "Content-Type": type, "Cache-Control": "no-store" });
     response.end(bytes);
   } catch {
-    response.writeHead(404).end("Not found");
+    // like Vercel: unknown paths get the site's 404 page
+    const page = await readFile(resolve(root, "404.html")).catch(() => null);
+    if (page) response.writeHead(404, { "Content-Type": types[".html"] }).end(page);
+    else response.writeHead(404).end("Not found");
   }
 }).listen(port, "127.0.0.1", () => console.log(`http://127.0.0.1:${port}/`));

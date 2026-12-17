@@ -1,1021 +1,542 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="翰林斉家株式会社 — 大阪市内を中心に、不動産売買・賃貸仲介・不動産管理・投資用物件のご提案・在日生活サポートを行う不動産会社。商いは、叫ばず、築くもの。" />
-  <meta name="theme-color" content="#0b0e13" />
-  <title>翰林斉家株式会社 — 商いは、叫ばず、築くもの。｜大阪の不動産</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="/site/assets/css/style.css" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23d8442e'/%3E%3Ctext x='32' y='36' font-family='serif' font-weight='700' font-size='40' fill='%23f2ede3' text-anchor='middle' dominant-baseline='central'%3E翰%3C/text%3E%3C/svg%3E" />
-  <script type="importmap">
-    { "imports": { "three": "/vendor/three.module.js" } }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="docTitle">翰林斉家株式会社｜大阪・中央区の不動産会社（売買・賃貸仲介・管理）</title>
+  <meta name="description" data-i18n-attr="content:docDesc" content="大阪市中央区の不動産会社、翰林斉家株式会社。大阪市内を中心に、不動産売買・賃貸仲介・不動産管理・投資用物件のご提案、在日生活サポートを日本語と中国語で行っています。商いは、叫ばず、築くもの。">
+  <link rel="canonical" href="https://www.hanlin.jp/">
+  <meta name="theme-color" content="#1F3557">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="翰林斉家株式会社">
+  <meta property="og:title" content="翰林斉家株式会社｜大阪・中央区の不動産会社">
+  <meta property="og:description" content="商いは、叫ばず、築くもの。大阪市内を中心に、不動産売買・賃貸仲介・管理を日本語と中国語で。">
+  <meta property="og:url" content="https://www.hanlin.jp/">
+  <meta property="og:image" content="https://www.hanlin.jp/site/assets/img/brand/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/site/assets/img/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/site/assets/img/brand/apple-touch-icon-180.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400..700&amp;family=Noto+Serif+JP:wght@400..700&amp;display=swap">
+  <link rel="stylesheet" href="/site/assets/css/hanlin.css">
+  <script src="/site/assets/js/boot.js"></script>
+  <script type="module" src="/site/assets/js/app.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "翰林斉家株式会社",
+    "alternateName": "HANLIN SAIKA CO., LTD.",
+    "url": "https://www.hanlin.jp/",
+    "logo": "https://www.hanlin.jp/site/assets/img/brand/icon-512.png",
+    "image": "https://www.hanlin.jp/site/assets/img/brand/og-image.jpg",
+    "telephone": "+81-6-7650-5103",
+    "faxNumber": "+81-6-7650-5103",
+    "email": "hanlin@hanlin.jp",
+    "foundingDate": "2022-06-13",
+    "address": {
+      "@type": "PostalAddress",
+      "postalCode": "540-0029",
+      "addressRegion": "大阪府",
+      "addressLocality": "大阪市中央区",
+      "streetAddress": "本町橋6番21号 シャンボール内本町302号室",
+      "addressCountry": "JP"
+    },
+    "areaServed": "大阪市",
+    "knowsLanguage": ["ja", "zh"],
+    "sameAs": ["https://www.youtube.com/@ninhao1379"]
+  }
   </script>
-  <link rel="modulepreload" href="/site/vendor/three.module.js" />
-  <link rel="modulepreload" href="/site/assets/js/city.js" />
-  <script>document.documentElement.classList.add("js");</script>
 </head>
-<body data-page="home">
-  <a class="skip" href="#top">本文へスキップ</a>
+<body class="home">
+  <a class="skip" href="#main" data-i18n="skip">本文へスキップ</a>
+  <svg class="sprite" aria-hidden="true" focusable="false"><symbol id="lockup" viewBox="0 0 1203.55 400"><g fill="currentColor"><g transform="scale(1.84456)"><g transform="translate(0 134.12)"><path d="M97.51 -84.5L28.23 -15.22L34.47 -8.98L79.87 -54.38L91.27 -42.98L62.22 -13.93L62.22 54.06L71.05 54.06L71.05 -10.27L97.51 -36.74L123.97 -10.27L123.97 54.06L132.8 54.06L132.8 -13.93L103.75 -42.98L115.15 -54.38L160.55 -8.98L166.79 -15.22L97.51 -84.5ZM108.92 -60.62L97.51 -49.21L86.1 -60.62L97.51 -72.02L108.92 -60.62ZM117.36 14.81L117.36 22.74L77.66 22.74L77.66 14.81L117.36 14.81ZM117.36 40.39L117.36 32.45L77.66 32.45L77.66 40.39L117.36 40.39Z"/><path class="lk-dot" d="M104.57 -98.84C104.57 -94.94 101.41 -91.78 97.51 -91.78C93.61 -91.78 90.45 -94.94 90.45 -98.84C90.45 -102.73 93.61 -105.89 97.51 -105.89C101.41 -105.89 104.57 -102.73 104.57 -98.84Z"/><path d="M250.16 -51.2H267.16V-48.4H251.06ZM274.76 -51.3H291.66V-48.5H275.66ZM264.16 -51.2H263.16L267.06 -55.8L276.16 -49Q275.76 -48.4 274.71 -47.85Q273.66 -47.3 272.16 -47.1V-2.6Q272.16 0.6 271.51 2.9Q270.86 5.2 268.66 6.6Q266.46 8 261.86 8.5Q261.76 6.4 261.36 4.75Q260.96 3.1 260.16 2.1Q259.36 1 258.01 0.25Q256.66 -0.5 254.06 -0.9V-2.5Q254.06 -2.5 255.81 -2.35Q257.56 -2.2 259.61 -2.05Q261.66 -1.9 262.36 -1.9Q264.16 -1.9 264.16 -3.7ZM288.16 -51.3H287.16L291.16 -56L300.36 -49.1Q299.96 -48.5 298.91 -47.95Q297.86 -47.4 296.46 -47.2V-3Q296.46 0.2 295.71 2.6Q294.96 5 292.66 6.45Q290.36 7.9 285.46 8.4Q285.36 6.2 284.91 4.5Q284.46 2.8 283.66 1.8Q282.76 0.6 281.16 -0.1Q279.56 -0.8 276.76 -1.3V-2.8Q276.76 -2.8 277.96 -2.75Q279.16 -2.7 280.86 -2.55Q282.56 -2.4 284.06 -2.35Q285.56 -2.3 286.16 -2.3Q287.36 -2.3 287.76 -2.75Q288.16 -3.2 288.16 -4.2ZM257.86 -46.1 267.96 -40.8Q267.56 -40.1 266.76 -39.75Q265.96 -39.4 264.26 -39.6Q261.56 -36.5 257.31 -32.95Q253.06 -29.4 248.26 -27.1L247.16 -28.3Q249.46 -30.8 251.56 -33.9Q253.66 -37 255.31 -40.25Q256.96 -43.5 257.86 -46.1ZM258.76 -28.5 268.86 -23Q268.46 -22.3 267.66 -21.95Q266.86 -21.6 265.16 -21.9Q261.96 -18.2 256.86 -13.9Q251.76 -9.6 245.96 -6.6L244.86 -7.8Q247.66 -10.7 250.36 -14.35Q253.06 -18 255.26 -21.75Q257.46 -25.5 258.76 -28.5ZM282.26 -46.4 292.36 -40.9Q291.96 -40.2 291.16 -39.85Q290.36 -39.5 288.66 -39.8Q286.06 -36.9 282.01 -33.5Q277.96 -30.1 273.46 -27.6L272.26 -28.9Q274.36 -31.3 276.36 -34.4Q278.36 -37.5 279.91 -40.7Q281.46 -43.9 282.26 -46.4ZM283.06 -30.2 293.36 -24.7Q292.96 -24 292.16 -23.7Q291.36 -23.4 289.66 -23.7Q286.76 -20.1 282.21 -16.1Q277.66 -12.1 272.46 -9.2L271.36 -10.5Q273.86 -13.2 276.16 -16.7Q278.46 -20.2 280.26 -23.75Q282.06 -27.3 283.06 -30.2ZM208.76 -70.3H237.26L242.46 -77.2Q242.46 -77.2 243.41 -76.4Q244.36 -75.6 245.91 -74.35Q247.46 -73.1 249.06 -71.7Q250.66 -70.3 251.96 -69Q251.56 -67.4 249.36 -67.4H209.56ZM208.36 -15.7H237.36L242.36 -22.5Q242.36 -22.5 243.26 -21.7Q244.16 -20.9 245.61 -19.7Q247.06 -18.5 248.56 -17.05Q250.06 -15.6 251.36 -14.4Q250.96 -12.8 248.66 -12.8H209.16ZM224.66 -84.5 237.26 -83.4Q237.16 -82.4 236.41 -81.7Q235.66 -81 233.76 -80.7V-55.9H224.66ZM216.66 -30.4H243.16V-27.6H216.66ZM216.46 -43.6H243.06V-40.8H216.46ZM238.06 -57H237.06L241.26 -61.7L250.56 -54.7Q250.16 -54.1 249.06 -53.5Q247.96 -52.9 246.46 -52.6V-28.1Q246.46 -27.8 245.21 -27.2Q243.96 -26.6 242.36 -26.15Q240.76 -25.7 239.36 -25.7H238.06ZM212.36 -57V-60.7L220.86 -57H243.26V-54.2H220.36V-26.6Q220.36 -26.2 219.36 -25.6Q218.36 -25 216.76 -24.45Q215.16 -23.9 213.56 -23.9H212.36ZM224.56 -29.5H233.76V6.3Q233.66 6.7 231.71 7.6Q229.76 8.5 226.26 8.5H224.56ZM276.66 -78.9Q273.96 -73.7 269.26 -68.7Q264.56 -63.7 258.86 -59.55Q253.16 -55.4 247.16 -52.6L246.36 -53.7Q249.96 -56.5 253.51 -60.2Q257.06 -63.9 260.21 -68.1Q263.36 -72.3 265.61 -76.5Q267.86 -80.7 268.76 -84.3L281.46 -81.7Q281.26 -81 280.46 -80.55Q279.66 -80.1 277.86 -79.9Q280.46 -76.1 284.66 -72.75Q288.86 -69.4 293.71 -66.9Q298.56 -64.4 303.16 -62.8V-61.6Q300.56 -60.7 299.01 -58.55Q297.46 -56.4 297.06 -53.9Q290.26 -58 284.81 -64.6Q279.36 -71.2 276.66 -78.9ZM359.26 -60.4H394.76L400.06 -67.5Q400.06 -67.5 401.01 -66.7Q401.96 -65.9 403.46 -64.65Q404.96 -63.4 406.61 -61.9Q408.26 -60.4 409.66 -59.1Q409.26 -57.5 406.96 -57.5H360.06ZM374.16 -60.4H384.06V-58.8Q380.06 -43 371.46 -29.85Q362.86 -16.7 349.16 -7.1L347.96 -8.4Q354.66 -15.1 359.86 -23.5Q365.06 -31.9 368.61 -41.35Q372.16 -50.8 374.16 -60.4ZM376.36 -84.2 389.36 -82.9Q389.16 -81.9 388.41 -81.15Q387.66 -80.4 385.66 -80.1V4.7Q385.66 5.3 384.51 6.15Q383.36 7 381.66 7.6Q379.96 8.2 378.26 8.2H376.36ZM316.56 -60.4H346.06L351.06 -67.2Q351.06 -67.2 352.66 -65.9Q354.26 -64.6 356.36 -62.7Q358.46 -60.8 360.16 -59.1Q359.76 -57.5 357.46 -57.5H317.36ZM333.36 -60.4H342.96V-58.8Q339.76 -44.8 333.26 -32.9Q326.76 -21 316.56 -11.7L315.26 -12.9Q319.86 -19.3 323.41 -27.1Q326.96 -34.9 329.46 -43.45Q331.96 -52 333.36 -60.4ZM333.76 -84.4 346.66 -83.1Q346.56 -82 345.81 -81.25Q345.06 -80.5 343.06 -80.2V5.3Q343.06 5.8 341.96 6.5Q340.86 7.2 339.16 7.75Q337.46 8.3 335.66 8.3H333.76ZM342.96 -50.6Q349.06 -48.4 352.51 -45.75Q355.96 -43.1 357.41 -40.4Q358.86 -37.7 358.71 -35.5Q358.56 -33.3 357.31 -31.95Q356.06 -30.6 354.16 -30.55Q352.26 -30.5 350.26 -32.3Q349.96 -35.2 348.61 -38.4Q347.26 -41.6 345.51 -44.6Q343.76 -47.6 341.96 -49.9ZM387.06 -59.8Q389.06 -51.6 392.61 -44.05Q396.16 -36.5 400.96 -30.5Q405.76 -24.5 411.36 -20.7L411.16 -19.6Q407.96 -17.5 406.31 -14.6Q404.66 -11.7 404.06 -7.9Q399.06 -13.6 395.31 -21.8Q391.56 -30 389.16 -39.6Q386.76 -49.2 385.26 -59ZM488.06 -41.3 500.76 -40.1Q500.66 -39.1 500.01 -38.5Q499.36 -37.9 497.76 -37.6V5.7Q497.76 6.2 496.56 6.85Q495.36 7.5 493.56 8Q491.76 8.5 489.86 8.5H488.06ZM443.26 -41.2 456.06 -40Q455.96 -39 455.26 -38.3Q454.56 -37.6 452.86 -37.4V-24.4Q452.76 -19.8 451.71 -15.15Q450.66 -10.5 447.96 -6.15Q445.26 -1.8 440.41 1.9Q435.56 5.6 427.76 8.3L426.86 7.2Q433.86 3.1 437.36 -2.15Q440.86 -7.4 442.06 -13.2Q443.26 -19 443.26 -24.6ZM446.56 -31.3H494.46V-28.5H446.56ZM446.56 -16H494.46V-13.1H446.56ZM464.66 -84.3 478.36 -83.2Q478.26 -82.3 477.56 -81.6Q476.86 -80.9 474.96 -80.6V-71.9H464.66ZM426.06 -73H497.06L503.26 -80.5Q503.26 -80.5 504.41 -79.65Q505.56 -78.8 507.31 -77.45Q509.06 -76.1 511.06 -74.6Q513.06 -73.1 514.76 -71.7Q514.36 -70.1 511.96 -70.1H426.96ZM448.56 -72.9Q453.06 -67 460.26 -62.85Q467.46 -58.7 476.56 -56.1Q485.66 -53.5 496.01 -52.15Q506.36 -50.8 517.06 -50.4V-49.2Q514.06 -48.4 512.26 -46.15Q510.46 -43.9 509.76 -40.5Q495.66 -42.2 483.56 -45.75Q471.46 -49.3 462.21 -55.6Q452.96 -61.9 447.26 -71.8ZM485.46 -71.6H499.06Q493.46 -64.5 485.41 -59Q477.36 -53.5 467.56 -49.5Q457.76 -45.5 446.71 -42.8Q435.66 -40.1 423.96 -38.5L423.46 -39.9Q433.66 -42.2 443.11 -45.35Q452.56 -48.5 460.76 -52.5Q468.96 -56.5 475.31 -61.3Q481.66 -66.1 485.46 -71.6ZM545.96 -56.7H595.26L600.76 -63.6Q600.76 -63.6 601.76 -62.75Q602.76 -61.9 604.31 -60.7Q605.86 -59.5 607.56 -58.1Q609.26 -56.7 610.76 -55.4Q610.66 -54.6 609.91 -54.2Q609.16 -53.8 608.06 -53.8H546.76ZM570.56 -56.7H582.46V-55.1Q577.26 -50.1 569.86 -45.85Q562.46 -41.6 553.71 -38.35Q544.96 -35.1 535.76 -32.8L534.96 -34.2Q542.06 -37 548.66 -40.7Q555.26 -44.4 560.91 -48.55Q566.56 -52.7 570.56 -56.7ZM566.16 -46.7 567.16 -47.6Q573.86 -43.2 578.11 -37.45Q582.36 -31.7 584.51 -25.5Q586.66 -19.3 587.01 -13.45Q587.36 -7.6 586.26 -2.9Q585.16 1.8 582.86 4.6Q581.16 6.7 577.86 7.65Q574.56 8.6 569.76 8.5Q569.66 4.5 567.46 2.5Q566.46 1.6 564.16 0.75Q561.86 -0.1 558.96 -0.7V-2.1Q561.06 -1.9 563.71 -1.7Q566.36 -1.5 568.76 -1.4Q571.16 -1.3 572.36 -1.3Q573.46 -1.3 574.16 -1.5Q574.86 -1.7 575.26 -2.3Q576.66 -4.2 577.36 -7.9Q578.06 -11.6 577.86 -16.45Q577.66 -21.3 576.41 -26.65Q575.16 -32 572.61 -37.2Q570.06 -42.4 566.16 -46.7ZM571.36 -43 577.36 -34.7Q572.26 -31 565.21 -27.4Q558.16 -23.8 550.26 -20.75Q542.36 -17.7 534.66 -15.8L533.96 -17.2Q540.86 -20.1 547.96 -24.3Q555.06 -28.5 561.21 -33.4Q567.36 -38.3 571.36 -43ZM577.46 -30.8 583.66 -21.8Q577.66 -16.7 569.21 -12.1Q560.76 -7.5 551.01 -4Q541.26 -0.5 531.26 1.6L530.56 0.1Q539.76 -2.9 548.71 -7.75Q557.66 -12.6 565.21 -18.5Q572.76 -24.4 577.46 -30.8ZM583.86 -56.4Q585.86 -47.1 589.71 -39.45Q593.56 -31.8 598.86 -25.7Q604.16 -19.6 610.61 -15.05Q617.06 -10.5 624.26 -7.3L623.96 -6.3Q617.46 -5.7 614.56 1.4Q605.86 -4.4 599.36 -12.3Q592.86 -20.2 588.61 -30.9Q584.36 -41.6 582.16 -55.6ZM608.96 -50.6 620.16 -43Q619.76 -42.3 618.96 -42.05Q618.16 -41.8 616.46 -42.2Q613.46 -40.1 609.41 -37.75Q605.36 -35.4 600.81 -33.15Q596.26 -30.9 591.66 -29.1L590.76 -30.3Q594.06 -33.2 597.56 -36.85Q601.06 -40.5 604.11 -44.15Q607.16 -47.8 608.96 -50.6ZM543.56 -71.5H614.86V-68.6H543.56ZM572.46 -84.4 585.96 -83.3Q585.86 -82.3 585.06 -81.55Q584.26 -80.8 582.36 -80.5V-69.7H572.46ZM543.26 -78.1H544.76Q546.86 -72.1 546.71 -67.4Q546.56 -62.7 544.91 -59.55Q543.26 -56.4 540.96 -54.9Q539.56 -53.8 537.76 -53.6Q535.96 -53.4 534.46 -54.05Q532.96 -54.7 532.26 -56.3Q531.46 -58.5 532.56 -60.35Q533.66 -62.2 535.66 -63.3Q537.56 -64.5 539.36 -66.75Q541.16 -69 542.31 -71.95Q543.46 -74.9 543.26 -78.1ZM610.16 -71.5H609.06L614.36 -76.7L623.56 -67.9Q622.96 -67.3 622.06 -67.15Q621.16 -67 619.66 -66.8Q617.06 -64.5 612.96 -61.8Q608.86 -59.1 605.46 -57.4L604.36 -58.1Q605.36 -60 606.51 -62.4Q607.66 -64.8 608.66 -67.2Q609.66 -69.6 610.16 -71.5Z"/><path d="M208.36 54.06V53.26L212.08 52.89H212.68L216.47 53.26V54.06ZM210.91 54.06Q210.96 51.88 210.96 49.65Q210.96 47.43 210.96 45.2V43.87Q210.96 41.61 210.96 39.4Q210.96 37.19 210.91 34.98H213.98Q213.95 37.16 213.94 39.38Q213.92 41.61 213.92 43.87V44.52Q213.92 47.22 213.94 49.54Q213.95 51.85 213.98 54.06ZM212.44 44.68V43.77H224.06V44.68ZM220.01 54.06V53.26L223.78 52.89H224.4L228.12 53.26V54.06ZM222.5 54.06Q222.56 51.88 222.57 49.58Q222.58 47.28 222.58 44.52V43.87Q222.58 41.61 222.57 39.4Q222.56 37.19 222.5 34.98H225.6Q225.55 37.16 225.53 39.38Q225.52 41.61 225.52 43.87V45.2Q225.52 47.41 225.53 49.63Q225.55 51.85 225.6 54.06ZM208.36 35.78V34.98H216.47V35.78L212.68 36.12H212.08ZM220.01 35.78V34.98H228.12V35.78L224.4 36.12H223.78ZM249.44 54.06V53.26L252.01 52.92H252.48L255.31 53.26V54.06ZM251.31 54.06 257.71 34.85H259.53L266.05 54.06H263.04L257.42 36.75H257.97L257.86 37.11L252.48 54.06ZM254.14 47.69 254.27 46.83H262.33L262.46 47.69ZM259.92 54.06V53.23L263.4 52.92H264.41L267.92 53.23V54.06ZM288.96 54.06V53.26L291.69 52.89H292.34L295.77 53.26V54.06ZM291.45 54.06V35.63H292.39L292.57 46.47V54.06ZM300.99 35.78V34.98H307.81V35.78L305.08 36.12H304.48ZM303.8 54.19 292.13 37.16 292.08 37.08 291.32 35.97 288.96 35.78V34.98H294.1L304.79 50.71L304.32 50.86L304.24 43.14V34.98H305.26V54.19ZM329.8 54.06 329.83 53.26 333.57 52.89H333.91V54.06ZM332.37 54.06Q332.43 51.88 332.43 49.71Q332.43 47.54 332.43 45.56V43.87Q332.43 41.61 332.43 39.38Q332.43 37.16 332.37 34.98H335.44Q335.39 37.16 335.38 39.4Q335.36 41.63 335.36 43.97V45.53Q335.36 47.48 335.38 49.67Q335.39 51.85 335.44 54.06ZM333.91 54.06V53.13H343.16L341.73 53.88L342.83 48.76H344.05L343.94 54.06ZM329.8 35.78V34.98H338.12V35.78L334.3 36.12H333.57ZM365.99 54.06V53.26L369.76 52.89H370.41L374.21 53.26V54.06ZM368.56 54.06Q368.62 51.88 368.62 49.65Q368.62 47.43 368.62 45.2V43.87Q368.62 41.61 368.62 39.4Q368.62 37.19 368.56 34.98H371.63Q371.61 37.16 371.59 39.38Q371.58 41.61 371.58 43.87V45.17Q371.58 47.41 371.59 49.63Q371.61 51.85 371.63 54.06ZM365.99 35.78V34.98H374.21V35.78L370.41 36.12H369.76ZM396.3 54.06V53.26L399.03 52.89H399.68L403.12 53.26V54.06ZM398.8 54.06V35.63H399.74L399.92 46.47V54.06ZM408.34 35.78V34.98H415.15V35.78L412.42 36.12H411.83ZM411.15 54.19 399.48 37.16 399.42 37.08 398.67 35.97 396.3 35.78V34.98H401.45L412.14 50.71L411.67 50.86L411.59 43.14V34.98H412.61V54.19ZM469.23 54.5Q467.64 54.5 466.12 54.07Q464.6 53.65 463.59 53L463.74 48.91H464.94L465.98 53.49L464.6 52.87L464.39 51.98Q465.67 52.89 466.66 53.2Q467.64 53.52 469 53.52Q471.05 53.52 472.26 52.59Q473.47 51.67 473.47 49.9Q473.47 48.97 473.14 48.29Q472.82 47.61 472.06 47.07Q471.31 46.52 470.01 45.98L468.87 45.48Q466.45 44.47 465.2 43.1Q463.95 41.74 463.95 39.66Q463.95 37.97 464.8 36.82Q465.64 35.68 467.08 35.09Q468.53 34.51 470.32 34.51Q471.83 34.51 473.01 34.89Q474.2 35.26 475.21 35.97L475.05 39.81H473.81L472.82 35.45L474.25 36.1L474.38 37.03Q473.34 36.17 472.52 35.85Q471.7 35.52 470.58 35.52Q468.81 35.52 467.67 36.37Q466.53 37.21 466.53 38.85Q466.53 40.28 467.36 41.15Q468.19 42.02 469.67 42.65L470.89 43.17Q472.87 44 474.01 44.84Q475.16 45.69 475.64 46.69Q476.12 47.69 476.12 49.07Q476.12 50.71 475.29 51.94Q474.46 53.18 472.91 53.84Q471.36 54.5 469.23 54.5ZM497.36 54.06V53.26L499.93 52.92H500.4L503.24 53.26V54.06ZM499.23 54.06 505.63 34.85H507.45L513.97 54.06H510.96L505.34 36.75H505.89L505.78 37.11L500.4 54.06ZM502.07 47.69 502.2 46.83H510.26L510.39 47.69ZM507.84 54.06V53.23L511.32 52.92H512.34L515.85 53.23V54.06ZM537.06 54.06V53.26L540.83 52.89H541.48L545.28 53.26V54.06ZM539.63 54.06Q539.69 51.88 539.69 49.65Q539.69 47.43 539.69 45.2V43.87Q539.69 41.61 539.69 39.4Q539.69 37.19 539.63 34.98H542.7Q542.68 37.16 542.66 39.38Q542.65 41.61 542.65 43.87V45.17Q542.65 47.41 542.66 49.63Q542.68 51.85 542.7 54.06ZM537.06 35.78V34.98H545.28V35.78L541.48 36.12H540.83ZM570.13 54.06Q570.18 51.88 570.18 49.65Q570.18 47.43 570.18 45.2V43.87Q570.18 41.61 570.18 39.4Q570.18 37.19 570.13 34.98H573.09Q573.04 37.16 573.03 39.38Q573.02 41.61 573.02 43.87V46.31Q573.02 47.85 573.03 49.85Q573.04 51.85 573.09 54.06ZM567.56 54.06V53.26L571.33 52.89H571.95L575.54 53.26V54.06ZM567.56 35.78V34.98H575.67V35.78L571.95 36.12H571.33ZM578.29 54.06V53.26L581.83 52.89H582.35L585.73 53.26V54.06ZM578.35 35.78V34.98H584.9V35.78L582.09 36.12L581.49 36.15ZM571.53 49.02 571.46 47.48H571.82L572.34 46.81L582.01 34.98H583.29ZM581.05 54.06 575.43 43.77 577.31 41.58 584.22 54.06ZM605.77 54.06V53.26L608.35 52.92H608.82L611.65 53.26V54.06ZM607.65 54.06 614.04 34.85H615.86L622.39 54.06H619.37L613.76 36.75H614.3L614.2 37.11L608.82 54.06ZM610.48 47.69 610.61 46.83H618.67L618.8 47.69ZM616.25 54.06V53.23L619.74 52.92H620.75L624.26 53.23V54.06Z"/></g></g></g></symbol><symbol id="mark" viewBox="0 0 1000 1000"><path fill="currentColor" d="M500 206.99L153.5 553.5L184.69 584.69L411.76 357.63L468.8 414.67L323.52 559.96L323.52 900L367.64 900L367.64 578.23L500 445.87L632.36 578.23L632.36 900L676.48 900L676.48 559.96L531.2 414.67L588.24 357.63L815.31 584.69L846.5 553.5L500 206.99ZM557.04 326.43L500 383.48L442.96 326.43L500 269.39L557.04 326.43ZM599.27 703.66L599.27 743.37L400.73 743.37L400.73 703.66L599.27 703.66ZM599.27 831.61L599.27 791.9L400.73 791.9L400.73 831.61L599.27 831.61Z"/><circle class="lk-dot" cx="500" cy="135.3" r="35.3"/></symbol></svg>
 
-  <!-- ==================== PRELOADER ==================== -->
-  <div class="loader" id="loader" aria-hidden="true">
-    <div class="loader-panel loader-panel--ink"></div>
-    <div class="loader-core">
-      <div class="loader-kanji"><span class="loader-kanji-fill">築</span><span class="loader-kanji-ghost">築</span></div>
-      <div class="loader-meta">
-        <span class="loader-word">HANLIN SAIKA — OSAKA</span>
-        <span class="loader-count" id="loaderCount">000</span>
+  <!-- ============ header ============ -->
+  <header class="hd" id="hd">
+    <div class="hd-in">
+      <a class="hd-brand" href="/" aria-label="翰林斉家株式会社 ホーム" data-i18n-attr="aria-label:brandHome">
+        <svg class="lockup" viewBox="0 0 1203.55 400" aria-hidden="true" focusable="false"><use href="#lockup"/></svg>
+      </a>
+      <nav class="hd-nav" aria-label="メインメニュー" data-i18n-attr="aria-label:navLabel">
+        <a href="#philosophy" data-i18n="navPhilosophy">理念</a>
+        <a href="#services" data-i18n="navServices">事業内容</a>
+        <a href="#property" data-i18n="navProperty">物件情報</a>
+        <a href="#media" data-i18n="navMedia">情報発信</a>
+        <a href="#company" data-i18n="navCompany">会社情報</a>
+      </nav>
+      <div class="hd-side">
+        <div class="lang" role="group" aria-label="言語 / 语言">
+          <button type="button" data-lang="ja" lang="ja" aria-pressed="true" aria-label="日本語"><span class="lg-l">日本語</span><span class="lg-s">日</span></button>
+          <button type="button" data-lang="zh-Hant" lang="zh-Hant" aria-pressed="false" aria-label="繁體中文"><span class="lg-l">繁體</span><span class="lg-s">繁</span></button>
+          <button type="button" data-lang="zh-Hans" lang="zh-Hans" aria-pressed="false" aria-label="简体中文"><span class="lg-l">简体</span><span class="lg-s">简</span></button>
+        </div>
+        <a class="hd-tel" href="tel:0676505103"><small>TEL</small>06-7650-5103</a>
+        <a class="btn btn-shu hd-cta" href="#contact" data-i18n="navContact">ご相談</a>
+        <button class="hd-burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="メニュー" data-i18n-attr="aria-label:menu"><span></span><span></span></button>
       </div>
     </div>
-  </div>
-
-  <!-- ==================== CURSOR ==================== -->
-  <div class="cursor" id="cursor" aria-hidden="true">
-    <div class="cursor-dot" id="cursorDot"></div>
-    <div class="cursor-ring" id="cursorRing"><span class="cursor-label" id="cursorLabel"></span></div>
-  </div>
-
-  <!-- ==================== GRAIN ==================== -->
-  <div class="grain" aria-hidden="true"></div>
-
-  <!-- ==================== PROGRESS ==================== -->
-  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
-
-  <!-- ==================== NAV ==================== -->
-  <header class="nav" id="nav" data-theme-now="dark">
-    <a class="nav-brand" href="#top" data-cursor="hover">
-      <span class="seal seal--mini" aria-hidden="true">
-        <svg viewBox="0 0 64 64" role="img">
-          <rect x="2" y="2" width="60" height="60" fill="none" stroke="currentColor" stroke-width="3"/>
-          <text x="46" y="20" class="seal-t">翰</text>
-          <text x="46" y="48" class="seal-t">林</text>
-          <text x="18" y="20" class="seal-t">斉</text>
-          <text x="18" y="48" class="seal-t">家</text>
-        </svg>
-      </span>
-      <span class="nav-brand-text">
-        <b>翰林斉家株式会社</b>
-        <i>HANLIN SAIKA CO., LTD.</i>
-      </span>
-    </a>
-    <nav class="nav-links" aria-label="主要ナビゲーション">
-      <a href="#philosophy" data-cursor="hover"><i>01</i>理念</a>
-      <a href="#services" data-cursor="hover"><i>02</i>業務</a>
-      <a href="#property" data-cursor="hover"><i>03</i>物件</a>
-      <a href="#osaka" data-cursor="hover"><i>04</i>大阪</a>
-      <a href="company/index.html#profile" data-company-link data-cursor="hover"><i>05</i>会社概要</a>
-      <a href="company/index.html#history" data-company-link data-cursor="hover"><i>06</i>会社沿革</a>
-      <a href="company/index.html#news" data-company-link data-cursor="hover"><i>07</i>お知らせ</a>
-    </nav>
-    <div class="nav-side">
-      <span class="nav-clock" aria-label="大阪の現在時刻">OSAKA <b id="clock">--:--</b> JST</span>
-      <div class="lang-switch" aria-label="中文表示切替">
-        <button type="button" data-lang-button="zh-Hant" data-cursor="hover">中文繁体</button>
-        <button type="button" data-lang-button="zh-Hans" data-cursor="hover">中文简体</button>
-      </div>
-      <a class="btn btn--seal" href="#contact" data-magnetic data-cursor="hover"><span>ご相談</span></a>
-    </div>
-    <button class="nav-burger" id="navBurger" aria-label="メニューを開く" aria-controls="mnav" aria-expanded="false">
-      <span></span><span></span>
-    </button>
   </header>
 
-  <!-- Mobile menu -->
-  <div class="mnav" id="mnav" aria-hidden="true">
-    <nav aria-label="モバイルナビゲーション">
-      <a href="#philosophy" style="--i:0"><em>〇一</em>理念<i>Philosophy</i></a>
-      <a href="#services" style="--i:1"><em>〇二</em>業務<i>Services</i></a>
-      <a href="#property" style="--i:2"><em>〇三</em>物件<i>Property</i></a>
-      <a href="#osaka" style="--i:3"><em>〇四</em>大阪<i>Osaka</i></a>
-      <a href="company/index.html#profile" data-company-link style="--i:4"><em>〇五</em>会社概要<i>Profile</i></a>
-      <a href="company/index.html#history" data-company-link style="--i:5"><em>〇六</em>会社沿革<i>History</i></a>
-      <a href="company/index.html#news" data-company-link style="--i:6"><em>〇七</em>お知らせ<i>News</i></a>
+  <div class="menu" id="menu" inert>
+    <nav class="menu-nav" aria-label="メインメニュー" data-i18n-attr="aria-label:navLabel">
+      <a href="#philosophy"><i>01</i><span data-i18n="navPhilosophy">理念</span></a>
+      <a href="#services"><i>02</i><span data-i18n="navServices">事業内容</span></a>
+      <a href="#property"><i>03</i><span data-i18n="navProperty">物件情報</span></a>
+      <a href="#media"><i>04</i><span data-i18n="navMedia">情報発信</span></a>
+      <a href="#company"><i>05</i><span data-i18n="navCompany">会社情報</span></a>
+      <a href="#contact"><i>06</i><span data-i18n="navContactLong">お問い合わせ</span></a>
     </nav>
-    <div class="mnav-foot">
-      <a href="tel:0676505103">06-7650-5103</a>
-      <a href="mailto:hanlin@hanlin.jp">hanlin@hanlin.jp</a>
-      <div class="lang-switch lang-switch--mobile" aria-label="中文表示切替">
-        <button type="button" data-lang-button="zh-Hant">中文繁体</button>
-        <button type="button" data-lang-button="zh-Hans">中文简体</button>
-      </div>
+    <div class="lang lang--menu" role="group" aria-label="言語 / 语言">
+      <button type="button" data-lang="ja" lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-lang="zh-Hant" lang="zh-Hant" aria-pressed="false">繁體中文</button>
+      <button type="button" data-lang="zh-Hans" lang="zh-Hans" aria-pressed="false">简体中文</button>
+    </div>
+    <div class="menu-contact">
+      <a class="btn btn-paper" href="tel:0676505103">TEL 06-7650-5103</a>
+      <a class="btn btn-ghost" href="mailto:hanlin@hanlin.jp">hanlin@hanlin.jp</a>
     </div>
   </div>
 
-  <aside class="resource-rail" id="resourceRail" aria-label="提携リンク">
-    <div class="resource-tools">
-      <button class="resource-drag" type="button" aria-label="右側リンクをドラッグして移動" title="ドラッグして移動">
-        <span class="resource-grip" aria-hidden="true">⋮⋮</span>
-        <span class="resource-drag-label">移動</span>
-      </button>
-      <button class="resource-toggle" type="button" aria-expanded="true" aria-controls="resourceRailBody" data-resource-toggle>折叠</button>
-    </div>
-    <div class="resource-rail-body" id="resourceRailBody">
-      <section class="resource-block">
-        <h2>外部リンク</h2>
-        <a class="resource-link resource-link--partner" href="https://mirai-toshi.co.jp/estate/data.php?c=search&amp;add_area%5B%5D=%E5%A4%A7%E9%98%AA%E5%BA%9C&amp;add_area%5B%5D=%E5%85%B5%E5%BA%AB%E7%9C%8C&amp;order_key=buy_cost&amp;order=ASC" target="_blank" rel="noopener noreferrer" data-cursor="hover">
-          <span>未来都市開発</span>
-        </a>
-        <a class="resource-link resource-link--youtube" href="https://www.youtube.com/@ninhao1379" target="_blank" rel="noopener noreferrer" data-cursor="hover">
-          <span>翰林斉家 YouTube</span>
-        </a>
-      </section>
-      <section class="resource-block">
-        <h2>微信服务号</h2>
-        <a class="resource-link" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4048760903205126151&amp;scene=126&amp;sessionid=1782787622450#wechat_redirect" target="_blank" rel="noopener noreferrer" data-cursor="hover">翰林+</a>
-        <a class="resource-link" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4023899665366958087&amp;scene=126&amp;sessionid=1782787659463#wechat_redirect" target="_blank" rel="noopener noreferrer" data-cursor="hover">翰林说房</a>
-        <a class="resource-link" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4023897646229012490&amp;scene=126&amp;sessionid=1782787945666#wechat_redirect" target="_blank" rel="noopener noreferrer" data-cursor="hover">物件精选</a>
-        <a class="resource-link" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4048762162754617361&amp;scene=126&amp;sessionid=1782787734324#wechat_redirect" target="_blank" rel="noopener noreferrer" data-cursor="hover">豆知识</a>
-        <a class="resource-link" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4023894734358626310&amp;scene=126&amp;sessionid=1782787768558#wechat_redirect" target="_blank" rel="noopener noreferrer" data-cursor="hover">术语速查</a>
-        <a class="resource-link" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4048858344034140160&amp;scene=126&amp;sessionid=1782787810812#wechat_redirect" target="_blank" rel="noopener noreferrer" data-cursor="hover">生活点滴</a>
-        <a class="resource-link" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4290617086096965634&amp;scene=126&amp;sessionid=1782787879776#wechat_redirect" target="_blank" rel="noopener noreferrer" data-cursor="hover">関西万博</a>
-        <a class="resource-link" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4290656389711790082&amp;scene=126&amp;sessionid=1782787844465#wechat_redirect" target="_blank" rel="noopener noreferrer" data-cursor="hover">跑步+</a>
-        <a class="resource-link" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4355842215575666711#wechat_redirect" target="_blank" rel="noopener noreferrer" data-cursor="hover">盛合㊑</a>
-      </section>
-    </div>
-  </aside>
+  <main id="main">
 
-  <main id="top">
-
-    <!-- ==================== HERO ==================== -->
-    <section class="hero" id="hero" data-nav="dark">
-      <div class="hero-canvas-wrap" aria-hidden="true">
-        <canvas id="city"></canvas>
-        <div class="hero-haze"></div>
-        <div class="hero-vignette"></div>
-      </div>
-
-      <div class="hero-inner">
-        <p class="hero-eyebrow" data-hero-fade>
-          <span class="hero-eyebrow-jp">大阪・中央区の不動産会社</span>
-          <span class="hero-eyebrow-rule"></span>
-          <span class="hero-eyebrow-en">REAL ESTATE, OSAKA</span>
-        </p>
-
-        <h1 class="hero-title" aria-label="商いは、叫ばず、築くもの。">
-          <span class="ht-line"><span class="ht-inner" data-split>商いは、叫ばず、</span></span>
-          <span class="ht-line"><span class="ht-inner" data-split>築くもの<b class="ht-period">。</b></span></span>
-        </h1>
-
-        <p class="hero-lead" data-hero-fade>
-          大阪の街で、ひと組ひと組のご縁を、ていねいに。<br />
-          不動産売買・賃貸仲介・管理の翰林斉家株式会社です。
-        </p>
-
-        <ul class="hero-cred" data-hero-fade aria-label="免許・所属団体">
-          <li>宅地建物取引業 大阪府知事（1）第66017号</li>
-          <li>（公社）全日本不動産協会 会員</li>
-          <li>（公社）不動産保証協会 会員</li>
-        </ul>
-      </div>
-
-      <div class="hero-vertical" data-hero-fade aria-hidden="true">
-        <span>翰林斉家株式会社 — 大阪・中央区</span>
-      </div>
-
-      <div class="hero-foot" data-hero-fade>
-        <a class="hero-scroll" href="#philosophy" data-cursor="hover">
-          <span class="hero-scroll-line" aria-hidden="true"></span>
-          <span>SCROLL</span>
-        </a>
-        <p class="hero-coords">34.6851° N, 135.5136° E — OSAKA, JAPAN</p>
-      </div>
-    </section>
-
-    <!-- ==================== MARQUEE ==================== -->
-    <div class="marquee" data-nav="dark" aria-hidden="true">
-      <div class="marquee-row marquee-row--a" id="marqueeA">
-        <div class="marquee-track">
-          <span>不動産売買<i>・</i>賃貸仲介<i>・</i>不動産管理<i>・</i>投資・収益物件<i>・</i>在日生活サポート<i>・</i></span>
-          <span>不動産売買<i>・</i>賃貸仲介<i>・</i>不動産管理<i>・</i>投資・収益物件<i>・</i>在日生活サポート<i>・</i></span>
-        </div>
-      </div>
-      <div class="marquee-row marquee-row--b" id="marqueeB">
-        <div class="marquee-track">
-          <span><em>Sales</em> — <em>Leasing</em> — <em>Management</em> — <em>Investment</em> — <em>Life&nbsp;Support</em> — </span>
-          <span><em>Sales</em> — <em>Leasing</em> — <em>Management</em> — <em>Investment</em> — <em>Life&nbsp;Support</em> — </span>
-        </div>
-      </div>
-    </div>
-
-    <!-- ==================== PHILOSOPHY ==================== -->
-    <section class="philosophy" id="philosophy" data-nav="light">
-      <div class="section-head" data-reveal>
-        <span class="section-no">〇一</span>
-        <span class="section-rule"></span>
-        <span class="section-en">PHILOSOPHY</span>
-        <h2 class="section-jp">理念</h2>
-      </div>
-
-      <div class="phil-grid">
-        <div class="phil-statement">
-          <p class="rl" data-reveal="lines">
-            <span class="rl-line"><span class="rl-inner">五年の歳月をかけて、</span></span>
-            <span class="rl-line"><span class="rl-inner">言葉を学び、街を歩き、</span></span>
-            <span class="rl-line"><span class="rl-inner">信頼をひとつずつ、</span></span>
-            <span class="rl-line"><span class="rl-inner"><mark>積み上げて</mark>きました。</span></span>
-          </p>
-          <div class="phil-copy" data-reveal>
-            <p>これは、一人の中国人が定年後、五年をかけてゼロから日本語を学び、大阪で立ち上げた不動産会社です。</p>
-            <p>いまは、条件のシンプルな売買・賃貸を中心に。複雑なご相談は、内容を確認したうえで<span class="nw">「できること」</span>と<span class="nw">「できないこと」</span>を正直にお伝えします。</p>
-            <p>派手な広告も、強引な営業もありません。あるのは、目の前のひとつのご縁に、静かに向き合う時間だけです。</p>
+    <!-- ============ hero: 青図 / blueprint ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="eyebrow"><span data-i18n="heroEyebrow">大阪・中央区の不動産会社</span></p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="ln" data-i18n="heroL1">商いは、叫ばず、</span>
+            <span class="ln"><span data-i18n="heroL2">築くもの</span><span class="kuten">。</span></span>
+          </h1>
+          <p class="hero-lead" data-i18n-html="heroLead">大阪の街で、ひと組ひと組のご縁を、ていねいに。<br>不動産売買・賃貸仲介・管理の翰林斉家株式会社です。</p>
+          <div class="hero-actions">
+            <a class="btn btn-paper" href="#property"><span data-i18n="ctaProperty">物件情報を見る</span><svg class="arr" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h14M11 1l4 4-4 4"/></svg></a>
+            <a class="btn btn-ghost" href="#contact"><span data-i18n="ctaContact">相談する</span></a>
           </div>
         </div>
 
-        <figure class="phil-quote" data-reveal>
-          <blockquote class="phil-quote-vertical">
-            <p>商売は叫ぶものではなく、築くもの。</p>
-            <p>良いことをすれば、運も良くなる。</p>
-          </blockquote>
-          <figcaption class="phil-quote-cap">— 創業の信念</figcaption>
-          <div class="hanko" id="hanko" aria-hidden="true">
-            <svg viewBox="0 0 120 120" role="img">
-              <rect x="4" y="4" width="112" height="112" fill="none" stroke="currentColor" stroke-width="5"/>
-              <text x="86" y="40" class="hanko-t">翰</text>
-              <text x="86" y="96" class="hanko-t">林</text>
-              <text x="34" y="40" class="hanko-t">斉</text>
-              <text x="34" y="96" class="hanko-t">家</text>
-            </svg>
-          </div>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ==================== SERVICES (horizontal) ==================== -->
-    <section class="services" id="services" data-nav="light">
-      <div class="services-pin" id="servicesPin">
-        <div class="section-head section-head--inpin" data-reveal>
-          <span class="section-no">〇二</span>
-          <span class="section-rule"></span>
-          <span class="section-en">SERVICES</span>
-          <h2 class="section-jp">業務内容</h2>
-          <p class="section-note">五つの仕事。どれも、急がず、ていねいに。</p>
-        </div>
-
-        <div class="sv-track" id="svTrack">
-          <article class="sv-card" data-cursor="drag">
-            <span class="sv-num" aria-hidden="true">壱</span>
-            <div class="sv-icon" aria-hidden="true">
-              <!-- machiya storefront with noren -->
-              <svg viewBox="0 0 48 48"><path class="draw" d="M4 19 24 7l20 12M10 15.5V38h28V15.5M14 21h12m-12 0v6m4-6v7m4-7v6m4-6v7M31 25h7v8h-7zM34.5 25v8M31 29h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>不動産売買</h3>
-            <p class="sv-en">SALES &amp; PURCHASE</p>
-            <p>大阪市内を中心に、住宅や小規模物件の売買を。価格も、条件も、手続きの流れも、納得できるまで一緒に確認します。</p>
-          </article>
-
-          <article class="sv-card" data-cursor="drag">
-            <span class="sv-num" aria-hidden="true">弐</span>
-            <div class="sv-icon" aria-hidden="true">
-              <!-- door with key -->
-              <svg viewBox="0 0 48 48"><path class="draw" d="M11 10h15v28H11zM15 14h7v24M20 26h.01M36 12.5a3.5 3.5 0 1 0 .01 0M36 19.5V34m0-6h4m-4 4h3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>賃貸仲介</h3>
-            <p class="sv-en">LEASING</p>
-            <p>希望条件の整理から、内見、契約まで。住まいも、店舗・事務所も。わかりやすいご説明をお約束します。</p>
-          </article>
-
-          <article class="sv-card" data-cursor="drag">
-            <span class="sv-num" aria-hidden="true">参</span>
-            <div class="sv-icon" aria-hidden="true">
-              <!-- building elevation, seal of care -->
-              <svg viewBox="0 0 48 48"><path class="draw" d="M8 12h17v26H8zM8 20h17M8 28h17M14 34h5v4M31 22h11v11H31zM34 25h5v5h-5M33 16h7v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>不動産管理</h3>
-            <p class="sv-en">MANAGEMENT</p>
-            <p>入居者対応から、募集、契約まわりまで。物件の状態を見ながら、オーナーさまと一緒に実務的な管理を考えます。</p>
-          </article>
-
-          <article class="sv-card" data-cursor="drag">
-            <span class="sv-num" aria-hidden="true">肆</span>
-            <div class="sv-icon" aria-hidden="true">
-              <!-- value built step by step + dimension line -->
-              <svg viewBox="0 0 48 48"><path class="draw" d="M6 38h8v-6h8m0 6v-6m0 0v-6h8m0 6v-6m0 0v-6h8v18M6 38h32M6 12v6m32-6v6M6 15h32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>投資・収益物件</h3>
-            <p class="sv-en">INVESTMENT</p>
-            <p>立地、賃料、管理状況。数字の裏側まで情報を整理し、リスクも含めて、判断の材料をそろえます。</p>
-          </article>
-
-          <article class="sv-card" data-cursor="drag">
-            <span class="sv-num" aria-hidden="true">伍</span>
-            <div class="sv-icon" aria-hidden="true">
-              <!-- two voices, one home -->
-              <svg viewBox="0 0 48 48"><path class="draw" d="M8 10h22v13H17l-5 5v-5H8zM14 16.5h.01M19 16.5h.01M24 16.5h.01M26 27h14v10h-3v4l-5-4h-6zM30 31l3-2.5 3 2.5v3h-6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <h3>在日生活サポート</h3>
-            <p class="sv-en">LIFE SUPPORT</p>
-            <p>言葉や手続きに不安があっても、大丈夫。日本での暮らしの始まりを、中国語でも支えます。WeChat公式アカウント「翰林斉家」でも発信中。</p>
-          </article>
-
-          <article class="sv-card sv-card--cta" data-cursor="hover">
-            <p class="sv-cta-jp">どの窓口か迷ったら、<br />そのままご相談ください。</p>
-            <a class="btn btn--line" href="#contact" data-magnetic data-cursor="hover"><span>お問い合わせへ</span><i>→</i></a>
-          </article>
-        </div>
-
-        <div class="sv-progress" aria-hidden="true"><span id="svProgressBar"></span></div>
-      </div>
-    </section>
-
-    <!-- ==================== PROPERTY ==================== -->
-    <section class="property" id="property" data-nav="dark">
-      <div class="section-head section-head--dark" data-reveal>
-        <span class="section-no">〇三</span>
-        <span class="section-rule"></span>
-        <span class="section-en">PROPERTY</span>
-        <h2 class="section-jp">物件情報</h2>
-      </div>
-
-      <div class="prop-grid" data-featured-property>
-        <div class="prop-art" data-reveal aria-hidden="true">
-          <!-- Isometric building: Iwamoto Mansion rooftop -->
-          <svg viewBox="0 0 520 560" id="propSvg">
-            <defs>
-              <linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="rgba(242,237,227,.12)"/>
-                <stop offset="1" stop-color="rgba(242,237,227,.02)"/>
-              </linearGradient>
-            </defs>
-            <g class="prop-lines" fill="none" stroke="rgba(242,237,227,.85)" stroke-width="1.4" stroke-linejoin="round">
-              <!-- ground -->
-              <path class="draw" d="M40 470 260 350l220 120-220 120z" stroke="rgba(242,237,227,.28)"/>
-              <!-- building body -->
-              <path class="draw" d="M150 420V180l110-60 110 60v240l-110 60z" fill="url(#wallG)"/>
-              <path class="draw" d="M150 180l110 60 110-60M260 240v240"/>
-              <!-- floors left face -->
-              <g stroke="rgba(242,237,227,.4)">
-                <path d="M150 220l110 60M150 260l110 60M150 300l110 60M150 340l110 60M150 380l110 60"/>
-                <path d="M370 220l-110 60M370 260l-110 60M370 300l-110 60M370 340l-110 60M370 380l-110 60"/>
-              </g>
-              <!-- windows -->
-              <g class="prop-windows" stroke="none" fill="rgba(200,164,92,.75)">
-                <rect x="176" y="238" width="14" height="18" transform="skewY(28)" class="w w1"/>
-                <rect x="206" y="222" width="14" height="18" transform="skewY(28)" class="w w2"/>
-                <rect x="176" y="318" width="14" height="18" transform="skewY(28)" class="w w3"/>
-                <rect x="226" y="300" width="14" height="18" transform="skewY(28)" class="w w4"/>
-                <rect x="206" y="302" width="14" height="18" transform="skewY(28)" class="w w5"/>
-              </g>
-              <!-- rooftop space highlight -->
-              <path class="prop-roof" d="M150 180l110-60 110 60-110 60z" fill="rgba(216,68,46,.14)" stroke="rgba(216,68,46,.9)" stroke-width="1.6"/>
-              <!-- rooftop railing -->
-              <path class="draw" d="M150 172v8m110-68v8m110 52v8M150 172l110-60 110 60" stroke="rgba(242,237,227,.6)"/>
-              <!-- billboard wall -->
-              <path class="prop-bill" d="M282 262l72-40v96l-72 40z" fill="rgba(216,68,46,.08)" stroke="rgba(216,68,46,.9)" stroke-width="1.6"/>
-              <text x="296" y="316" class="prop-bill-t" transform="skewY(-28) translate(0 172)">AD</text>
-              <!-- beacon -->
-              <circle class="prop-beacon" cx="260" cy="112" r="4" fill="#d8442e" stroke="none"/>
-              <path d="M260 120v-6" stroke="rgba(242,237,227,.6)"/>
-              <!-- dims -->
-              <g class="prop-dims" stroke="rgba(242,237,227,.35)" stroke-dasharray="3 5">
-                <path d="M150 168 40 228m0 0v6m110-66v6"/>
-                <text x="42" y="186" class="dim-t" stroke="none">約80㎡</text>
-              </g>
+        <figure class="hero-fig" aria-hidden="true">
+          <svg class="bp" viewBox="40 30 980 1000" focusable="false">
+            <g class="bp-guides">
+              <path class="bp-axis" d="M500 60V1000"/>
+              <path class="bp-dash" d="M169.1 238.19h661.8v661.81H169.1z"/>
+              <path class="bp-dash" d="M120 569.1h760"/>
+              <path class="bp-dash" d="M169.1 569.1 80 658.2M830.9 569.1l89.1 89.1"/>
+              <circle class="bp-dash" cx="500" cy="135.3" r="70.6"/>
+              <path class="bp-window" d="M500 269.39 557.04 326.43 500 383.48 442.96 326.43z"/>
+            </g>
+            <g class="bp-build">
+              <path class="s s1" pathLength="1" d="M169.1 569.1 500 238.19l330.9 330.91"/>
+              <path class="s s2" pathLength="1" d="M345.58 569.1 588.25 326.43"/>
+              <path class="s s2" pathLength="1" d="M654.42 569.1 411.75 326.43"/>
+              <path class="s s3" pathLength="1" d="M345.58 900V569.1"/>
+              <path class="s s3" pathLength="1" d="M654.42 900V569.1"/>
+              <path class="s s4 s-floor" pathLength="1" d="M400.73 723.52h198.54"/>
+              <path class="s s5 s-floor" pathLength="1" d="M400.73 811.76h198.54"/>
+            </g>
+            <path class="bp-solid" d="M500 206.99L153.5 553.5L184.69 584.69L411.76 357.63L468.8 414.67L323.52 559.96L323.52 900L367.64 900L367.64 578.23L500 445.87L632.36 578.23L632.36 900L676.48 900L676.48 559.96L531.2 414.67L588.24 357.63L815.31 584.69L846.5 553.5L500 206.99ZM557.04 326.43L500 383.48L442.96 326.43L500 269.39L557.04 326.43ZM599.27 703.66L599.27 743.37L400.73 743.37L400.73 703.66L599.27 703.66ZM599.27 831.61L599.27 791.9L400.73 791.9L400.73 831.61L599.27 831.61Z"/>
+            <circle class="bp-ripple" cx="500" cy="135.3" r="35.3"/>
+            <circle class="bp-dot" cx="500" cy="135.3" r="35.3"/>
+            <g class="bp-dims">
+              <path d="M905 238.19V900M893 250.19l24-24M893 581.1l24-24M893 912l24-24"/>
+              <path d="M345.58 955h308.84M333.58 967l24-24M642.42 967l24-24"/>
+              <path d="M260.1 569.1a91 91 0 0 0-26.65-64.35"/>
+              <text x="930" y="412">15u</text>
+              <text x="930" y="743">15u</text>
+              <text x="500" y="1004" text-anchor="middle">14u</text>
+              <text x="276" y="532">45°</text>
             </g>
           </svg>
-          <span class="prop-art-cap">IWAMOTO MANSION — ROOFTOP &amp; WALL, KONOHANA-KU</span>
-        </div>
-
-        <div class="prop-info">
-          <p class="prop-badge" data-reveal><span class="prop-badge-dot" aria-hidden="true"></span><span data-featured-status>募集中 — NOW LEASING</span></p>
-          <h3 class="prop-title rl" data-reveal="lines">
-            <span class="rl-line"><span class="rl-inner">岩本マンション</span></span>
-            <span class="rl-line"><span class="rl-inner"><span class="nw">屋上スペース</span><span class="nw"><span class="prop-amp">＋</span>外壁広告</span></span></span>
-          </h3>
-          <p class="prop-lead" data-reveal>
-            大阪市此花区、約80㎡の屋上。空が近く、建物の一面をまるごと使える外壁も。
-            広告に、撮影に、企画の始まりに——「見せ方」から一緒に考えられる場所です。
-          </p>
-          <dl class="prop-specs" data-reveal>
-            <div><dt>所在地</dt><dd>大阪市此花区春日出南</dd></div>
-            <div><dt>面積</dt><dd>約<b data-count="80">0</b>㎡の利用可能スペース</dd></div>
-            <div><dt>賃料</dt><dd><b>¥100,000</b> / 月</dd></div>
-            <div><dt>契約期間</dt><dd>応相談</dd></div>
-          </dl>
-          <p class="prop-note" data-reveal>※ 205号室・301号室は現在入居中のため、募集を停止しています。空き予定はお問い合わせください。</p>
-          <a class="btn btn--washi" href="#contact" data-magnetic data-cursor="hover" data-reveal><span>この物件について聞く</span><i>→</i></a>
-        </div>
+          <figcaption class="hero-figcap"><span>0° · 45° · 90°</span><span data-i18n="heroFig">一字成家 ——「斉」の字で、家を建てる。</span></figcaption>
+        </figure>
       </div>
-      <div class="site-property-list" data-property-list hidden></div>
-      <p class="site-property-list" data-property-empty hidden></p>
+
+      <div class="wrap hero-foot">
+        <a class="news-pill" href="/company/#news" data-news-pill hidden>
+          <span class="news-pill-tag" data-i18n="newsLabel">お知らせ</span>
+          <time></time>
+          <span class="news-pill-title" lang="ja"></span>
+          <svg class="arr" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h14M11 1l4 4-4 4"/></svg>
+        </a>
+        <ul class="hero-cred" aria-label="免許・所属団体" data-i18n-attr="aria-label:credLabel">
+          <li data-i18n="cred1">宅地建物取引業 大阪府知事（1）第66017号</li>
+          <li data-i18n="cred2">（公社）全日本不動産協会 会員</li>
+          <li data-i18n="cred3">（公社）不動産保証協会 会員</li>
+        </ul>
+      </div>
     </section>
 
-    <!-- ==================== OSAKA AREAS ==================== -->
-    <section class="osaka" id="osaka" data-nav="dark">
-      <div class="section-head section-head--dark" data-reveal>
-        <span class="section-no">〇四</span>
-        <span class="section-rule"></span>
-        <span class="section-en">AREA</span>
-        <h2 class="section-jp">大阪という街</h2>
-        <p class="section-note section-note--dark">歩いて、覚えた街から。</p>
-      </div>
+    <!-- ============ 01 philosophy ============ -->
+    <section class="sec sec-paper" id="philosophy" aria-labelledby="ph-title">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <p class="sec-label"><svg class="roof" viewBox="0 0 22 16" aria-hidden="true"><path d="M3 14 11 6l8 8"/><circle cx="11" cy="2" r="2"/></svg><span class="sec-no">01</span><span class="sec-en">Philosophy</span></p>
+          <h2 class="sec-title" id="ph-title" data-i18n="phTitle">理念</h2>
+        </header>
 
-      <div class="area-wrap">
-        <ul class="area-list" id="areaList">
-          <li class="area-row is-active" data-area="chuo" data-cursor="hover" tabindex="0" role="button" aria-pressed="true">
-            <span class="area-jp">中央区</span>
-            <span class="area-en">CHUO</span>
-            <span class="area-desc">事務所のある街。歴史と商いが交差する、大阪の背骨。</span>
-            <span class="area-tag">事務所所在地</span>
-          </li>
-          <li class="area-row" data-area="kita" data-cursor="hover" tabindex="0" role="button" aria-pressed="false">
-            <span class="area-jp">北区</span>
-            <span class="area-en">KITA</span>
-            <span class="area-desc" aria-hidden="true">梅田。大阪の玄関口、再開発がいちばん動く場所。</span>
-            <span class="area-tag">売買・賃貸</span>
-          </li>
-          <li class="area-resident">
-            <div class="area-row" data-area="konohana" data-cursor="hover" tabindex="0" role="button" aria-pressed="false">
-              <span class="area-jp">此花区</span>
-              <span class="area-en">KONOHANA</span>
-              <span class="area-desc" aria-hidden="true">湾岸の風と観覧車。管理物件「岩本マンション」のある街。</span>
-              <span class="area-tag">管理物件</span>
+        <div class="ph-grid">
+          <div class="ph-main">
+            <p class="ph-statement rv" data-i18n-html="phStatement">五年の歳月をかけて、<br>言葉を学び、街を歩き、<br>信頼をひとつずつ、<br><em>積み上げて</em>きました。</p>
+            <div class="ph-copy rv">
+              <p data-i18n="phCopy1">これは、一人の中国人が定年後、五年をかけてゼロから日本語を学び、大阪で立ち上げた不動産会社です。</p>
+              <p data-i18n-html="phCopy2">いまは、条件のシンプルな売買・賃貸を中心に。複雑なご相談は、内容を確認したうえで<span class="nw">「できること」</span>と<span class="nw">「できないこと」</span>を正直にお伝えします。</p>
+              <p data-i18n="phCopy3">派手な広告も、強引な営業もありません。あるのは、目の前のひとつのご縁に、静かに向き合う時間だけです。</p>
             </div>
-            <a class="area-resident-link" href="residents/index.html" lang="ja">入居者様専用ページ</a>
-          </li>
-          <li class="area-row" data-area="ikuno" data-cursor="hover" tabindex="0" role="button" aria-pressed="false">
-            <span class="area-jp">生野区</span>
-            <span class="area-en">IKUNO</span>
-            <span class="area-desc" aria-hidden="true">暮らしの匂いが残る街。管理物件を静かに見守る場所。</span>
-            <span class="area-tag">管理物件</span>
-          </li>
-          <li class="area-row" data-area="naniwa" data-cursor="hover" tabindex="0" role="button" aria-pressed="false">
-            <span class="area-jp">浪速区</span>
-            <span class="area-en">NANIWA</span>
-            <span class="area-desc" aria-hidden="true">通天閣の足元。人情と商いの、いちばん濃いところ。</span>
-            <span class="area-tag">賃貸・店舗</span>
-          </li>
-          <li class="area-row" data-area="nishi" data-cursor="hover" tabindex="0" role="button" aria-pressed="false">
-            <span class="area-jp">西区</span>
-            <span class="area-en">NISHI</span>
-            <span class="area-desc" aria-hidden="true">堀江・靱公園。若い感性が集まる、水辺のまち。</span>
-            <span class="area-tag">売買・賃貸</span>
-          </li>
-        </ul>
+          </div>
 
-        <div class="area-art" aria-hidden="true">
-          <div class="area-art-frame">
-            <!-- 中央区: Osaka Castle -->
-            <svg viewBox="0 0 300 220" class="area-svg is-active" data-art="chuo" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M40 190h220M70 190v-30l-10-4v-14h180v14l-10 4v30"/>
-              <path d="M96 142h108l-8-22H104zM112 120h76l-7-18h-62zM124 102h52l-6-16h-40z"/>
-              <path d="M136 86h28l-4-12h-20zM146 74l4-10 4 10"/>
-              <path d="M104 120c-6-4-10-8-10-8m104 8c6-4 10-8 10-8M118 102c-5-3-8-6-8-6m72 6c5-3 8-6 8-6M132 86c-4-2-6-4-6-4m42 4c4-2 6-4 6-4"/>
-              <path d="M60 190v-16m180 16v-16" stroke-dasharray="2 4"/>
-            </svg>
-            <!-- 北区: Umeda Sky Building -->
-            <svg viewBox="0 0 300 220" class="area-svg" data-art="kita" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M30 190h240"/>
-              <path d="M96 190V60h34v130M170 190V60h34v130"/>
-              <path d="M96 74h108M96 60l17-14 17 14m40 0l17-14 17 14"/>
-              <circle cx="150" cy="88" r="16"/>
-              <path d="M130 60h40M113 100l24 22m50-22l-24 22" />
-              <path d="M104 120h18M104 140h18M104 160h18M178 120h18M178 140h18M178 160h18"/>
-            </svg>
-            <!-- 此花区: Ferris wheel + crane -->
-            <svg viewBox="0 0 300 220" class="area-svg" data-art="konohana" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M20 190h260"/>
-              <circle cx="110" cy="110" r="52"/>
-              <circle cx="110" cy="110" r="6"/>
-              <path d="M110 58v104M58 110h104M74 74l72 72M146 74l-72 72"/>
-              <path d="M110 162l-26 28m26-28l26 28"/>
-              <path d="M210 190V96l44-20v114M210 116h44M210 146h44M226 96v94M240 90v100"/>
-            </svg>
-            <!-- 生野区: quiet managed residence -->
-            <svg viewBox="0 0 300 220" class="area-svg" data-art="ikuno" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M28 190h244"/>
-              <path d="M58 190V98l72-38 72 38v92"/>
-              <path d="M58 98l72 38 72-38M130 136v54"/>
-              <path d="M82 120h28v24H82zM150 120h28v24h-28zM82 156h28v22H82zM150 156h28v22h-28z"/>
-              <path d="M218 190v-68h34v68M218 138h34M218 154h34M218 170h34"/>
-              <path d="M48 190c14-10 34-10 48 0m104 0c14-10 34-10 48 0" stroke-dasharray="2 5"/>
-              <path d="M40 86c24-10 38-24 42-42m0 0c8 18 22 30 42 36" stroke="rgba(242,237,227,.45)"/>
-            </svg>
-            <!-- 浪速区: Tsutenkaku -->
-            <svg viewBox="0 0 300 220" class="area-svg" data-art="naniwa" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M40 190h220"/>
-              <path d="M118 190l14-44h36l14 44M132 146l10-58h16l10 58"/>
-              <path d="M142 88l-20-32h56l-20 32M126 66h48"/>
-              <path d="M146 56V36h8v20M143 36h14M150 36V24"/>
-              <circle cx="150" cy="118" r="10"/>
-              <path d="M112 190c14-8 62-8 76 0" stroke-dasharray="2 4"/>
-            </svg>
-            <!-- 西区: bridges over river -->
-            <svg viewBox="0 0 300 220" class="area-svg" data-art="nishi" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M20 150h260M20 190h260" />
-              <path d="M50 150c30-44 170-44 200 0M70 150c26-32 134-32 160 0"/>
-              <path d="M100 150v-24m50-9v33m50-33v9m0 24v-24M125 150v-30m100 30v-18"/>
-              <path d="M36 170c10 4 22 4 32 0s22-4 32 0 22 4 32 0 22-4 32 0 22 4 32 0 22-4 32 0" stroke-dasharray="1 6"/>
+          <figure class="ph-quote rv">
+            <blockquote class="tate">
+              <p data-i18n="quote1">商売は叫ぶものではなく、築くもの。</p>
+              <p data-i18n="quote2">良いことをすれば、運も良くなる。</p>
+            </blockquote>
+            <figcaption data-i18n="quoteCap">— 創業の信念</figcaption>
+            <img class="ph-seal" src="/site/assets/img/brand/favicon.svg" alt="" width="64" height="64">
+          </figure>
+        </div>
+
+        <ol class="promises">
+          <li class="rv">
+            <span class="promise-no" aria-hidden="true">一</span>
+            <h3 data-i18n="pr1t">正直に</h3>
+            <p data-i18n-html="pr1">「できること」と「できないこと」を、<span class="nw">はじめに</span>お伝えします。</p>
+          </li>
+          <li class="rv">
+            <span class="promise-no" aria-hidden="true">二</span>
+            <h3 data-i18n="pr2t">二つの言葉で</h3>
+            <p data-i18n="pr2">日本語と中国語（簡体字・繁体字）で、契約までわかりやすくご説明します。</p>
+          </li>
+          <li class="rv">
+            <span class="promise-no" aria-hidden="true">三</span>
+            <h3 data-i18n="pr3t">急がず、ていねいに</h3>
+            <p data-i18n="pr3">価格も、条件も、手続きの流れも。ご納得いただけるまで、一緒に確認します。</p>
+          </li>
+        </ol>
+
+        <!-- 一字成家: the mark, explained -->
+        <div class="story rv" id="ichiji">
+          <div class="story-fig">
+            <svg class="story-mark" viewBox="110 60 780 880" role="img" aria-labelledby="story-title" data-story-mark>
+              <defs><clipPath id="storyClip"><path d="M500 206.99L153.5 553.5L184.69 584.69L411.76 357.63L468.8 414.67L323.52 559.96L323.52 900L367.64 900L367.64 578.23L500 445.87L632.36 578.23L632.36 900L676.48 900L676.48 559.96L531.2 414.67L588.24 357.63L815.31 584.69L846.5 553.5L500 206.99ZM557.04 326.43L500 383.48L442.96 326.43L500 269.39L557.04 326.43ZM599.27 703.66L599.27 743.37L400.73 743.37L400.73 703.66L599.27 703.66ZM599.27 831.61L599.27 791.9L400.73 791.9L400.73 831.61L599.27 831.61Z"/></clipPath></defs>
+              <path class="st-base" d="M500 206.99L153.5 553.5L184.69 584.69L411.76 357.63L468.8 414.67L323.52 559.96L323.52 900L367.64 900L367.64 578.23L500 445.87L632.36 578.23L632.36 900L676.48 900L676.48 559.96L531.2 414.67L588.24 357.63L815.31 584.69L846.5 553.5L500 206.99ZM557.04 326.43L500 383.48L442.96 326.43L500 269.39L557.04 326.43ZM599.27 703.66L599.27 743.37L400.73 743.37L400.73 703.66L599.27 703.66ZM599.27 831.61L599.27 791.9L400.73 791.9L400.73 831.61L599.27 831.61Z"/>
+              <g class="st-parts" clip-path="url(#storyClip)">
+                <path data-part="roof" d="M169.1 569.1 500 238.19l330.9 330.91"/>
+                <path data-part="brace" d="M345.58 569.1 588.25 326.43M654.42 569.1 411.75 326.43"/>
+                <path data-part="pillar" d="M345.58 900V569.1M654.42 900V569.1"/>
+                <path data-part="floor" class="st-floor" d="M400.73 723.52h198.54M400.73 811.76h198.54"/>
+              </g>
+              <circle class="st-halo" cx="500" cy="135.3" r="35.3"/>
+              <circle class="st-dot" cx="500" cy="135.3" r="35.3"/>
             </svg>
           </div>
-          <p class="area-art-label" id="areaArtLabel">CHUO-KU / 中央区</p>
+          <div class="story-body">
+            <p class="story-kicker" lang="ja">一字成家</p>
+            <h3 class="story-title" id="story-title" data-i18n="stTitle">「斉」の一字で、家を建てる。</h3>
+            <p class="story-lead" data-i18n="stLead">社名の「斉」の字を、家を建てるように一画ずつ組み上げたのが、私たちのしるしです。文字として「斉」と読め、かたちとして家に見える。名前と仕事が、ひとつになりました。</p>
+            <ol class="strokes">
+              <li><button type="button" data-part="dot" aria-pressed="false"><span class="glyph" lang="ja">丶</span><span class="arrow" aria-hidden="true"></span><span class="desc" data-i18n="stDot">屋根の上の朱点。太陽であり、印でもあります。</span></button></li>
+              <li><button type="button" data-part="roof" aria-pressed="false"><span class="glyph" lang="ja">一</span><span class="arrow" aria-hidden="true"></span><span class="desc" data-i18n="stRoof">大きな屋根。</span></button></li>
+              <li><button type="button" data-part="brace" aria-pressed="false"><span class="glyph" lang="ja">乂</span><span class="arrow" aria-hidden="true"></span><span class="desc" data-i18n="stBrace">交差する斜材。真ん中に、正方形の窓。</span></button></li>
+              <li><button type="button" data-part="pillar" aria-pressed="false"><span class="glyph" lang="ja">丿丨</span><span class="arrow" aria-hidden="true"></span><span class="desc" data-i18n="stPillar">二本の柱。</span></button></li>
+              <li><button type="button" data-part="floor" aria-pressed="false"><span class="glyph" lang="ja">二</span><span class="arrow" aria-hidden="true"></span><span class="desc" data-i18n="stFloor">床と基礎。</span></button></li>
+            </ol>
+            <p class="story-note" data-i18n-html="stNote">「斉家」は『大学』の「修身・斉家・治国・平天下」から。家をととのえること——それが、不動産会社の本分だと考えています。</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== NUMBERS ==================== -->
-    <section class="numbers" data-nav="light">
-      <ul class="num-list" data-stagger>
-        <li data-reveal>
-          <span class="num-big"><b data-count="5">0</b><i>年</i></span>
-          <span class="num-cap">日本語ゼロから、創業までの歳月</span>
-        </li>
-        <li data-reveal>
-          <span class="num-big"><b data-count="66017" data-count-pad="5">0</b><i>号</i></span>
-          <span class="num-cap">宅建業免許 大阪府知事（1）</span>
-        </li>
-        <li data-reveal data-featured-stat>
-          <span class="num-big"><b data-count="80">0</b><i>㎡</i></span>
-          <span class="num-cap">募集中の屋上スペース（此花区）</span>
-        </li>
-        <li data-reveal>
-          <span class="num-big"><b data-count="2">0</b><i>言語</i></span>
-          <span class="num-cap">日本語と中国語（簡体字・繁体字）でご対応</span>
-        </li>
-      </ul>
+    <!-- ============ 02 services ============ -->
+    <section class="sec sec-paper2" id="services" aria-labelledby="sv-title">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <p class="sec-label"><svg class="roof" viewBox="0 0 22 16" aria-hidden="true"><path d="M3 14 11 6l8 8"/><circle cx="11" cy="2" r="2"/></svg><span class="sec-no">02</span><span class="sec-en">Services</span></p>
+          <h2 class="sec-title" id="sv-title" data-i18n="svTitle">事業内容</h2>
+          <p class="sec-note" data-i18n="svNote">五つの仕事。どれも、急がず、ていねいに。大阪市内を中心にお手伝いしています。</p>
+        </header>
+
+        <ol class="svc-grid">
+          <li class="svc rv">
+            <span class="svc-no">01</span>
+            <svg class="svc-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 26 24 9l17 17M12 21v8M36 21v8M9 35h28M33 31l4 4-4 4M39 43H11M15 39l-4 4 4 4"/><circle class="ic-dot" cx="24" cy="3.6" r="2.4"/></svg>
+            <h3 data-i18n="sv1t">不動産売買</h3>
+            <p class="svc-en">Sales &amp; Purchase</p>
+            <p data-i18n="sv1">大阪市内を中心に、住宅や小規模物件の売買を。価格も、条件も、手続きの流れも、納得できるまで一緒に確認します。</p>
+          </li>
+          <li class="svc rv">
+            <span class="svc-no">02</span>
+            <svg class="svc-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 15 15l9 9-9 9zM24 24h19M36 24v7M42 24v6"/><circle class="ic-dot" cx="15" cy="24" r="2.4"/></svg>
+            <h3 data-i18n="sv2t">賃貸仲介</h3>
+            <p class="svc-en">Leasing</p>
+            <p data-i18n="sv2">希望条件の整理から、内見、契約まで。住まいも、店舗・事務所も。わかりやすいご説明をお約束します。</p>
+          </li>
+          <li class="svc rv">
+            <span class="svc-no">03</span>
+            <svg class="svc-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42V12h20v30M10 22h20M10 32h20M5 42h38M31 31l4 4 7-7"/><circle class="ic-dot" cx="20" cy="6.4" r="2.4"/></svg>
+            <h3 data-i18n="sv3t">不動産管理</h3>
+            <p class="svc-en">Property Management</p>
+            <p data-i18n="sv3">入居者対応から、募集、契約まわりまで。物件の状態を見ながら、オーナーさまと一緒に実務的な管理を考えます。</p>
+          </li>
+          <li class="svc rv">
+            <span class="svc-no">04</span>
+            <svg class="svc-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 42h38M9 42v-8h8v8M20 42V28h8v14M31 42V20h8v22M8 24 20 12M13 12h7v7"/><circle class="ic-dot" cx="35" cy="13.6" r="2.4"/></svg>
+            <h3 data-i18n="sv4t">投資・収益物件</h3>
+            <p class="svc-en">Investment</p>
+            <p data-i18n="sv4">立地、賃料、管理状況。数字の裏側まで情報を整理し、リスクも含めて、判断の材料をそろえます。</p>
+          </li>
+          <li class="svc rv">
+            <span class="svc-no">05</span>
+            <svg class="svc-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 7h24v16H15l-5 5v-5H5zM19 27h24v14h-5v5l-5-5H19zM25 33h12M25 37h8"/><circle class="ic-dot" cx="17" cy="15" r="2.4"/></svg>
+            <h3 data-i18n="sv5t">在日生活サポート</h3>
+            <p class="svc-en">Life Support</p>
+            <p data-i18n="sv5">言葉や手続きに不安があっても、大丈夫。日本での暮らしの始まりを、中国語でも支えます。</p>
+          </li>
+          <li class="svc svc-cta rv">
+            <p class="svc-cta-text" data-i18n-html="svCta">どの窓口か迷ったら、<br>そのままご相談ください。</p>
+            <a class="btn btn-paper" href="#contact"><span data-i18n="svCtaBtn">お問い合わせへ</span><svg class="arr" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h14M11 1l4 4-4 4"/></svg></a>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <!-- ==================== CONTACT ==================== -->
-    <section class="contact" id="contact" data-nav="dark">
-      <div class="section-head section-head--dark" data-reveal>
-        <span class="section-no">〇五</span>
-        <span class="section-rule"></span>
-        <span class="section-en">CONTACT</span>
-        <h2 class="section-jp">お問い合わせ</h2>
-      </div>
+    <!-- ============ 03 property ============ -->
+    <section class="sec sec-paper" id="property" aria-labelledby="pr-title">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <p class="sec-label"><svg class="roof" viewBox="0 0 22 16" aria-hidden="true"><path d="M3 14 11 6l8 8"/><circle cx="11" cy="2" r="2"/></svg><span class="sec-no">03</span><span class="sec-en">Property</span></p>
+          <h2 class="sec-title" id="pr-title" data-i18n="prTitle">物件情報</h2>
+          <p class="sec-note" data-i18n="prNote">現在ご紹介している物件です。最新の状況は、お気軽にお問い合わせください。</p>
+        </header>
 
-      <div class="contact-hero">
-        <h3 class="contact-big rl" data-reveal="lines">
-          <span class="rl-line"><span class="rl-inner">まずは、</span></span>
-          <span class="rl-line"><span class="rl-inner">お話から<b class="ht-period">。</b></span></span>
-        </h3>
-        <p class="contact-lead" data-reveal>
-          物件のこと、住まいのこと、日本での暮らしのこと。<br />
-          どんな小さなことでも、お気軽にお聞かせください。
-        </p>
-        <a class="btn btn--big" href="mailto:hanlin@hanlin.jp" data-magnetic data-cursor="hover" data-reveal>
-          <span>hanlin@hanlin.jp</span><i>→</i>
+        <article class="feat rv" data-featured aria-labelledby="feat-title">
+          <div class="feat-fig" aria-hidden="true">
+            <svg class="axo" viewBox="0 0 520 400" focusable="false">
+              <defs>
+                <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v10"/></pattern>
+              </defs>
+              <path class="axo-ground" d="M36 350h408"/>
+              <path class="axo-roof" d="M90 160h200l70-70H160z"/>
+              <path class="axo-wall" d="M290 160l70-70v190l-70 70z"/>
+              <path class="axo-line" d="M90 350V160h200v190M90 230h200M90 290h200M90 168h200"/>
+              <path class="axo-win" d="M110 182h30v30h-30zM155 182h30v30h-30zM200 182h30v30h-30zM245 182h30v30h-30zM110 242h30v30h-30zM155 242h30v30h-30zM200 242h30v30h-30zM245 242h30v30h-30zM110 302h30v30h-30zM245 302h30v30h-30zM170 310h50v40h-50z"/>
+              <path class="axo-lead" d="M225 125l40-40h84M325 220h70"/>
+              <circle class="axo-pin" cx="225" cy="125" r="5"/>
+              <circle class="axo-pin" cx="325" cy="220" r="5"/>
+              <text class="axo-t" x="270" y="76" data-i18n="axoRoof">屋上 約80㎡</text>
+              <text class="axo-t" x="400" y="225" data-i18n="axoWall">外壁（広告面）</text>
+            </svg>
+            <p class="feat-figcap" lang="en">IWAMOTO MANSION · KONOHANA-KU</p>
+          </div>
+          <div class="feat-body">
+            <p class="status" data-status="open"><span class="status-dot" aria-hidden="true"></span><span data-status-label>募集中</span></p>
+            <h3 class="feat-title" id="feat-title"><span class="feat-name" lang="ja">岩本マンション</span><span data-i18n="featTitle">屋上スペース＋外壁広告</span></h3>
+            <p class="feat-lead" data-i18n="featLead">大阪市此花区、約80㎡の屋上。空が近く、建物の一面をまるごと使える外壁も。広告に、撮影に、企画の始まりに——「見せ方」から一緒に考えられる場所です。</p>
+            <dl class="specs">
+              <div><dt data-i18n="spLoc">所在地</dt><dd lang="ja">大阪市此花区春日出南</dd></div>
+              <div><dt data-i18n="spArea">面積</dt><dd data-i18n="featArea">約80㎡の利用可能スペース</dd></div>
+              <div><dt data-i18n="spRent">賃料</dt><dd><b class="price">¥100,000</b> <span data-i18n="perMonth">／月</span></dd></div>
+              <div><dt data-i18n="spTerm">契約期間</dt><dd data-i18n="featTerm">応相談</dd></div>
+            </dl>
+            <p class="feat-note" data-featured-note hidden></p>
+            <div class="feat-actions">
+              <a class="btn btn-ai" href="mailto:hanlin@hanlin.jp" data-mail="featured"><span data-i18n="askProperty">この物件について問い合わせる</span></a>
+              <a class="btn btn-ghost" href="tel:0676505103"><span data-i18n="callUs">電話で問い合わせる</span></a>
+            </div>
+            <p class="feat-resident"><span data-i18n="residentsLead">岩本マンションにお住まいの方へ</span><a class="link" href="/residents/"><span data-i18n="residentsPage">入居者様専用ページ</span><svg class="arr" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h14M11 1l4 4-4 4"/></svg></a></p>
+          </div>
+        </article>
+
+        <div class="props" data-props></div>
+        <p class="props-empty" data-props-empty hidden></p>
+
+        <a class="partner rv" href="https://mirai-toshi.co.jp/estate/data.php?c=search&amp;add_area%5B%5D=%E5%A4%A7%E9%98%AA%E5%BA%9C&amp;add_area%5B%5D=%E5%85%B5%E5%BA%AB%E7%9C%8C&amp;order_key=buy_cost&amp;order=ASC" target="_blank" rel="noopener noreferrer">
+          <span class="partner-kind" data-i18n="partnerKind">提携先の売買物件</span>
+          <span class="partner-name" lang="ja">未来都市開発</span>
+          <span class="partner-desc" data-i18n="partnerDesc">大阪府・兵庫県の売物件を、価格の安い順に見る</span>
+          <svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg>
         </a>
       </div>
+    </section>
 
-      <div class="contact-grid" data-stagger>
-        <div class="c-card" data-reveal>
-          <span class="c-label">TEL / FAX</span>
-          <a class="c-value" href="tel:0676505103" data-cursor="hover">06-7650-5103</a>
-          <div class="hours" aria-label="電話受付時間（日曜・火曜 定休）">
-            <span class="hours-day is-closed"><b>日</b><i>休</i></span>
-            <span class="hours-day"><b>月</b><i>11-17</i></span>
-            <span class="hours-day is-closed"><b>火</b><i>休</i></span>
-            <span class="hours-day"><b>水</b><i>11-17</i></span>
-            <span class="hours-day"><b>木</b><i>11-17</i></span>
-            <span class="hours-day"><b>金</b><i>11-17</i></span>
-            <span class="hours-day"><b>土</b><i>11-17</i></span>
-          </div>
-          <p class="site-hours-notice" data-hours-notice hidden></p>
-        </div>
-        <div class="c-card" data-reveal>
-          <span class="c-label">LINE</span>
-          <span class="c-value">20220810miyazaki</span>
-          <span class="c-sub">ID検索で友だち追加</span>
-        </div>
-        <div class="c-card" data-reveal>
-          <span class="c-label">WECHAT（微信）</span>
-          <span class="c-value">翰林斉家</span>
-          <span class="c-sub">購入・賃貸ガイドを中国語で発信</span>
-        </div>
-        <div class="c-card" data-reveal>
-          <span class="c-label">YOUTUBE</span>
-          <a class="c-value" href="https://www.youtube.com/@ninhao1379" target="_blank" rel="noopener noreferrer" data-cursor="hover">@ninhao1379</a>
-          <span class="c-sub">大阪の物件と暮らしを動画で</span>
+    <!-- ============ 04 media ============ -->
+    <section class="sec sec-ai" id="media" aria-labelledby="md-title">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <p class="sec-label"><svg class="roof" viewBox="0 0 22 16" aria-hidden="true"><path d="M3 14 11 6l8 8"/><circle cx="11" cy="2" r="2"/></svg><span class="sec-no">04</span><span class="sec-en">Media</span></p>
+          <h2 class="sec-title" id="md-title" data-i18n="mdTitle">情報発信</h2>
+          <p class="sec-note" data-i18n="mdNote">動画と記事で、大阪の物件と暮らしをお届けしています。</p>
+        </header>
+
+        <div class="media-grid">
+          <article class="media-card media-yt rv">
+            <a class="yt-frame" href="https://www.youtube.com/@ninhao1379" target="_blank" rel="noopener noreferrer" aria-label="YouTube チャンネル「翰林斉家」を開く" data-i18n-attr="aria-label:ytOpen">
+              <video muted playsinline preload="none" poster="/site/assets/img/brand/intro_poster.jpg" data-play-once>
+                <source src="/site/assets/img/brand/intro_1080p.mp4" type="video/mp4">
+              </video>
+              <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M7 5v10l8-5z"/></svg></span>
+            </a>
+            <div class="media-body">
+              <p class="media-kind">YouTube</p>
+              <h3 class="media-title"><span lang="ja">翰林斉家</span> <small>@ninhao1379</small></h3>
+              <p data-i18n="ytDesc">大阪の物件と暮らしを、動画で。</p>
+              <a class="link" href="https://www.youtube.com/@ninhao1379" target="_blank" rel="noopener noreferrer"><span data-i18n="ytLink">チャンネルを見る</span><svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+            </div>
+          </article>
+
+          <article class="media-card media-wx rv">
+            <div class="media-body">
+              <p class="media-kind" data-i18n="wxKind">WeChat 服务号</p>
+              <h3 class="media-title"><span lang="ja">翰林斉家</span> <small>ID: jphanlin</small></h3>
+              <p data-i18n="wxDesc">購入・賃貸のガイドや、日本での暮らしの情報を、中国語で発信しています。</p>
+              <ul class="albums" lang="zh-Hans">
+                <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4048760903205126151&amp;scene=126&amp;sessionid=1782787622450#wechat_redirect" target="_blank" rel="noopener noreferrer">翰林+</a></li>
+                <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4023899665366958087&amp;scene=126&amp;sessionid=1782787659463#wechat_redirect" target="_blank" rel="noopener noreferrer">翰林说房</a></li>
+                <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4023897646229012490&amp;scene=126&amp;sessionid=1782787945666#wechat_redirect" target="_blank" rel="noopener noreferrer">物件精选</a></li>
+                <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4048762162754617361&amp;scene=126&amp;sessionid=1782787734324#wechat_redirect" target="_blank" rel="noopener noreferrer">豆知识</a></li>
+                <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4023894734358626310&amp;scene=126&amp;sessionid=1782787768558#wechat_redirect" target="_blank" rel="noopener noreferrer">术语速查</a></li>
+                <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4048858344034140160&amp;scene=126&amp;sessionid=1782787810812#wechat_redirect" target="_blank" rel="noopener noreferrer">生活点滴</a></li>
+                <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4290617086096965634&amp;scene=126&amp;sessionid=1782787879776#wechat_redirect" target="_blank" rel="noopener noreferrer">関西万博</a></li>
+                <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4290656389711790082&amp;scene=126&amp;sessionid=1782787844465#wechat_redirect" target="_blank" rel="noopener noreferrer">跑步+</a></li>
+                <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk5MDMyMDEzOQ==&amp;action=getalbum&amp;album_id=4355842215575666711#wechat_redirect" target="_blank" rel="noopener noreferrer">盛合㊑</a></li>
+              </ul>
+            </div>
+          </article>
         </div>
       </div>
+    </section>
 
-      <address class="contact-addr" data-reveal>
-        <span class="c-label">OFFICE</span>
-        <p>〒540-0029 大阪市中央区本町橋6-21 シャンボール内本町302号室</p>
-      </address>
+    <!-- ============ 05 company ============ -->
+    <section class="sec sec-paper2" id="company" aria-labelledby="co-title">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <p class="sec-label"><svg class="roof" viewBox="0 0 22 16" aria-hidden="true"><path d="M3 14 11 6l8 8"/><circle cx="11" cy="2" r="2"/></svg><span class="sec-no">05</span><span class="sec-en">Company</span></p>
+          <h2 class="sec-title" id="co-title" data-i18n="coTitle">会社情報</h2>
+        </header>
+
+        <div class="co-grid">
+          <div class="co-block rv">
+            <h3 class="co-h" data-i18n="coProfile">会社概要</h3>
+            <dl class="profile" data-profile="name,established,capital,representative,address,license" aria-busy="true"></dl>
+            <a class="link" href="/company/#profile" data-keep-lang><span data-i18n="coProfileMore">会社概要をすべて見る</span><svg class="arr" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h14M11 1l4 4-4 4"/></svg></a>
+          </div>
+          <div class="co-block rv">
+            <h3 class="co-h" data-i18n="coHistory">沿革</h3>
+            <ol class="timeline" data-history aria-busy="true"></ol>
+          </div>
+        </div>
+
+        <div class="co-block co-news rv" id="news">
+          <h3 class="co-h" data-i18n="newsLabel">お知らせ</h3>
+          <ul class="news-list" data-news="3" aria-busy="true"></ul>
+          <a class="link" href="/company/#news" data-keep-lang><span data-i18n="newsMore">お知らせ一覧</span><svg class="arr" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h14M11 1l4 4-4 4"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 contact ============ -->
+    <section class="sec sec-ai contact" id="contact" aria-labelledby="ct-title">
+      <div class="wrap">
+        <header class="sec-head rv">
+          <p class="sec-label"><svg class="roof" viewBox="0 0 22 16" aria-hidden="true"><path d="M3 14 11 6l8 8"/><circle cx="11" cy="2" r="2"/></svg><span class="sec-no">06</span><span class="sec-en">Contact</span></p>
+          <h2 class="ct-title" id="ct-title"><span class="ln" data-i18n="ctL1">まずは、</span><span class="ln"><span data-i18n="ctL2">お話から</span><span class="kuten">。</span></span></h2>
+          <p class="ct-lead" data-i18n-html="ctLead">物件のこと、住まいのこと、日本での暮らしのこと。<br>どんな小さなことでも、お気軽にお聞かせください。</p>
+        </header>
+
+        <div class="ct-grid">
+          <article class="ct-card ct-tel rv">
+            <p class="ct-kind">TEL / FAX</p>
+            <a class="ct-big" href="tel:0676505103">06-7650-5103</a>
+            <p class="ct-status" data-hours-status hidden></p>
+            <table class="hours" data-hours>
+              <caption data-i18n="hoursCaption">電話受付時間</caption>
+              <thead><tr><th scope="col">日</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th></tr></thead>
+              <tbody><tr><td class="is-closed">休</td><td>11:00<br>17:00</td><td class="is-closed">休</td><td>11:00<br>17:00</td><td>11:00<br>17:00</td><td>11:00<br>17:00</td><td>11:00<br>17:00</td></tr></tbody>
+            </table>
+            <p class="hours-notice" data-hours-notice hidden></p>
+          </article>
+
+          <article class="ct-card ct-mail rv">
+            <p class="ct-kind">E-mail</p>
+            <a class="ct-big ct-big--mail" href="mailto:hanlin@hanlin.jp">hanlin@hanlin.jp</a>
+            <p class="ct-text" data-i18n="mailDesc">ご相談の内容を簡単にお知らせください。確認のうえ、ご連絡いたします。</p>
+            <a class="btn btn-paper" href="mailto:hanlin@hanlin.jp" data-mail="general"><span data-i18n="mailBtn">メールで相談する</span><svg class="arr" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h14M11 1l4 4-4 4"/></svg></a>
+            <p class="ct-fine" data-i18n="mailFine">※ ご相談に必要な項目を入れた下書きが開きます。</p>
+          </article>
+
+          <article class="ct-card ct-sns rv">
+            <div class="ct-row">
+              <p class="ct-kind">LINE</p>
+              <p class="ct-mid"><span class="mono">20220810miyazaki</span></p>
+              <p class="ct-text" data-i18n="lineDesc">ID検索で友だち追加してください。</p>
+              <button class="btn btn-ghost btn-sm" type="button" data-copy="20220810miyazaki"><span data-i18n="copyId">IDをコピー</span></button>
+            </div>
+            <div class="ct-row">
+              <p class="ct-kind" data-i18n="wxKindShort">WeChat（微信）</p>
+              <p class="ct-mid"><span lang="ja">翰林斉家</span> <small class="mono">jphanlin</small></p>
+              <p class="ct-text" data-i18n="wxCt">服务号「翰林斉家」を検索してください。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="access rv" id="access">
+          <span id="osaka" class="anchor"></span>
+          <p class="ct-kind">Office</p>
+          <address lang="ja">〒540-0029 大阪市中央区本町橋6番21号 シャンボール内本町302号室</address>
+          <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9C%AC%E7%94%BA%E6%A9%8B6-21" target="_blank" rel="noopener noreferrer"><span data-i18n="mapLink">地図を開く</span><svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="footer" data-nav="dark">
-      <div class="footer-mark" aria-hidden="true">翰林斉家</div>
-      <div class="footer-grid">
-        <div class="footer-col">
-          <span class="footer-logo" aria-hidden="true">
-            <img src="/site/assets/img/hanlin-logo.png" alt="" />
-          </span>
-          <span class="seal seal--foot" aria-hidden="true">
-            <svg viewBox="0 0 64 64">
-              <rect x="2" y="2" width="60" height="60" fill="none" stroke="currentColor" stroke-width="3"/>
-              <text x="46" y="20" class="seal-t">翰</text>
-              <text x="46" y="48" class="seal-t">林</text>
-              <text x="18" y="20" class="seal-t">斉</text>
-              <text x="18" y="48" class="seal-t">家</text>
-            </svg>
-          </span>
-          <p class="footer-name">翰林斉家株式会社<br /><i>HANLIN SAIKA CO., LTD.</i></p>
-        </div>
-        <ul class="footer-cred">
-          <li>宅地建物取引業 大阪府知事（1）第66017号</li>
-          <li>（公社）全日本不動産協会 会員</li>
-          <li>（公社）不動産保証協会 会員</li>
-          <li>〒540-0029 大阪市中央区本町橋6-21 シャンボール内本町302号室</li>
-        </ul>
-        <div class="footer-links">
-          <a href="#philosophy" data-cursor="hover">理念</a>
-          <a href="#services" data-cursor="hover">業務</a>
-          <a href="#property" data-cursor="hover">物件</a>
-          <a href="#osaka" data-cursor="hover">大阪</a>
-          <a href="#contact" data-cursor="hover">連絡</a>
-          <a href="/guide" data-cursor="hover" class="footer-guide">制作の裏側（中文）→</a>
-        </div>
+  <!-- ============ footer ============ -->
+  <footer class="ft">
+    <div class="wrap ft-in">
+      <div class="ft-brand">
+        <svg class="lockup" viewBox="0 0 1203.55 400" role="img" aria-label="翰林斉家 HANLIN SAIKA"><use href="#lockup"/></svg>
       </div>
-      <div class="footer-base">
-        <p>© 2026 翰林斉家株式会社</p>
-        <p>Designed &amp; built by Claude — <a href="/guide" data-cursor="hover">how this site was made</a></p>
+      <div class="ft-info">
+        <p class="ft-name" lang="ja">翰林斉家株式会社<span>HANLIN SAIKA CO., LTD.</span></p>
+        <address lang="ja">〒540-0029 大阪市中央区本町橋6番21号<br>シャンボール内本町302号室</address>
+        <p class="ft-contact">TEL / FAX <a href="tel:0676505103">06-7650-5103</a><br>E-mail <a href="mailto:hanlin@hanlin.jp">hanlin@hanlin.jp</a></p>
       </div>
+      <div class="ft-cred">
+        <p data-i18n="cred1">宅地建物取引業 大阪府知事（1）第66017号</p>
+        <p data-i18n="cred2">（公社）全日本不動産協会 会員</p>
+        <p data-i18n="cred3">（公社）不動産保証協会 会員</p>
+      </div>
+      <nav class="ft-nav" aria-label="サイトマップ" data-i18n-attr="aria-label:sitemap">
+        <a href="#philosophy" data-i18n="navPhilosophy">理念</a>
+        <a href="#services" data-i18n="navServices">事業内容</a>
+        <a href="#property" data-i18n="navProperty">物件情報</a>
+        <a href="#media" data-i18n="navMedia">情報発信</a>
+        <a href="/company/" data-keep-lang data-i18n="navCompany">会社情報</a>
+        <a href="#contact" data-i18n="navContactLong">お問い合わせ</a>
+        <a href="/residents/" data-i18n="residentsPage">入居者様専用ページ</a>
+      </nav>
+    </div>
+    <div class="wrap ft-base">
+      <p>© 2026 <span lang="ja">翰林斉家株式会社</span></p>
+      <a class="totop" href="#top"><span data-i18n="toTop">ページの先頭へ</span><svg viewBox="0 0 10 16" aria-hidden="true"><path d="M5 15V1M1 5l4-4 4 4"/></svg></a>
+    </div>
   </footer>
 
-  <script>
-    (() => {
-      const dictionaries = {
-        "zh-Hant": {
-          title: "翰林齊家株式會社 — 買賣不是喧嘩，而是建立。｜大阪不動產",
-          description: "翰林齊家株式會社 — 以大阪市內為中心，提供不動產買賣、租賃仲介、不動產管理、投資物件提案與在日生活支援。",
-          text: {
-            ".skip": "跳至正文",
-            ".nav-brand-text b": "翰林齊家株式會社",
-            ".hero-eyebrow-jp": "大阪・中央區的不動產公司",
-            ".hero-lead": "在大阪這座城市，把人與人、人與住處的緣分穩穩連起來。<br />不動產買賣、租賃仲介、管理，這裡是翰林齊家株式會社。",
-            ".hero-vertical span": "翰林齊家株式會社 — 大阪・中央區",
-            ".section-head .section-jp": "理念",
-            ".philosophy .section-jp": "理念",
-            ".services .section-jp": "業務內容",
-            ".property .section-jp": "物件資訊",
-            ".osaka .section-jp": "大阪這座城市",
-            ".contact .section-jp": "諮詢聯絡",
-            ".services .section-note": "五項工作。每一項都不急躁，穩穩處理。",
-            ".osaka .section-note": "從走過、看過的街道開始。",
-            ".phil-quote-cap": "— 創業的信念",
-            "[data-featured-status]": "招租中 — NOW LEASING",
-            ".prop-title": "岩本公寓 屋頂空間與外牆廣告",
-            ".prop-lead": "大阪市此花區，約80坪的屋頂。靠近天空，也可把建築的一整面外牆作為展示。適合廣告、拍攝與企劃的起點。",
-            ".prop-note": "※ 205號室・301號室目前有人入住，暫停募集。空房預定請洽詢。",
-            ".prop-info .btn span": "詢問這個物件",
-            ".sv-cta-jp": "不知道該找哪個窗口時，<br />也請直接聯絡我們。",
-            ".sv-card--cta .btn span": "前往諮詢",
-            ".contact-lead": "物件、住處、日本生活上的事情。<br />再小的問題，也歡迎告訴我們。",
-            ".c-card:nth-child(2) .c-sub": "用 ID 搜尋加好友",
-            ".c-card:nth-child(3) .c-label": "WECHAT（微信）",
-            ".c-card:nth-child(3) .c-value": "翰林齊家",
-            ".c-card:nth-child(3) .c-sub": "以中文發信購屋與租屋指南",
-            ".c-card:nth-child(4) .c-sub": "用影片介紹大阪物件與生活",
-            ".contact-addr p": "〒540-0029 大阪市中央區本町橋6-21 Chambord 內本町302號室",
-            ".footer-mark": "翰林齊家",
-            ".footer-name": "翰林齊家株式會社<br /><i>HANLIN SAIKA CO., LTD.</i>",
-            ".footer-base p:first-child": "© 2026 翰林齊家株式會社",
-            ".resource-rail .resource-block:first-child h2": "外部連結",
-            ".resource-link--partner span": "未來都市開發",
-            ".resource-link--youtube span": "翰林齊家 YouTube",
-            ".resource-rail .resource-block:nth-child(2) h2": "微信服務號"
-          },
-          html: {
-            ".nav-links a:nth-child(1)": "<i>01</i>理念",
-            ".nav-links a:nth-child(2)": "<i>02</i>業務",
-            ".nav-links a:nth-child(3)": "<i>03</i>物件",
-            ".nav-links a:nth-child(4)": "<i>04</i>大阪",
-            ".nav-links a:nth-child(5)": "<i>05</i>公司概要",
-            ".nav-links a:nth-child(6)": "<i>06</i>公司沿革",
-            ".nav-links a:nth-child(7)": "<i>07</i>公告",
-            ".mnav nav a:nth-child(1)": "<em>〇一</em>理念<i>Philosophy</i>",
-            ".mnav nav a:nth-child(2)": "<em>〇二</em>業務<i>Services</i>",
-            ".mnav nav a:nth-child(3)": "<em>〇三</em>物件<i>Property</i>",
-            ".mnav nav a:nth-child(4)": "<em>〇四</em>大阪<i>Osaka</i>",
-            ".mnav nav a:nth-child(5)": "<em>〇五</em>公司概要<i>Profile</i>",
-            ".mnav nav a:nth-child(6)": "<em>〇六</em>公司沿革<i>History</i>",
-            ".mnav nav a:nth-child(7)": "<em>〇七</em>公告<i>News</i>",
-            ".nav-side .btn span": "諮詢",
-            ".footer-links a:nth-child(1)": "理念",
-            ".footer-links a:nth-child(2)": "業務",
-            ".footer-links a:nth-child(3)": "物件",
-            ".footer-links a:nth-child(4)": "大阪",
-            ".footer-links a:nth-child(5)": "聯絡",
-            ".footer-links .footer-guide": "製作幕後（中文）→"
-          },
-          services: ["不動產買賣", "租賃仲介", "不動產管理", "投資・收益物件", "在日生活支援"],
-          serviceDescriptions: [
-            "以大阪市內為中心，協助住宅與小規模物件買賣。價格、物件、手續流程，一起確認到能安心決定為止。",
-            "從整理希望條件，到看房與簽約。住宅、店鋪、事務所都會用容易理解的方式說明。",
-            "從入住應對、維修、簽約到日常管理，與屋主一起思考穩定、務實的管理方式。",
-            "整理地段、資料、管理狀況與風險，提供能判斷的材料，而不是只看表面的數字。",
-            "即使對語言與手續不安，也請放心。日本生活的開始，也能用中文商量。"
-          ],
-          heroTitleLines: ["買賣不是喧嘩，", "而是建立。"],
-          philosophyLines: ["花費五年的歲月，", "學習語言，走進街道，", "把信任一點一滴，", "累積起來。"],
-          philosophyCopy: [
-            "這是一位中國人在定居日本後，用五年時間從零開始學習日語，並在大阪創立的不動產公司。",
-            "現在，我們以物件買賣與租賃為中心，仔細聽取每一位客戶的情況，誠實說明可以做到的事，也誠實說明做不到的事。",
-            "我們沒有華麗的廣告，也沒有強勢的營業。真正重要的，是在您眼前的每一段緣分中，安靜而確實地面對。"
-          ],
-          quoteLines: ["買賣不是靠喊出來，", "而是靠信任建立起來。"],
-          contactLines: ["先從，", "聊一聊開始。"],
-          numbers: ["從日語零基礎到創業的歲月", "宅建業許可 大阪府知事（1）第66017號", "招租中的屋頂空間（此花區）", "日語與中文（簡體字・繁體字）對應"],
-          propertySpecs: [
-            ["所在地", "大阪市此花區春日出南"],
-            ["面積", "約80坪可使用空間"],
-            ["租金", "¥100,000 / 月"],
-            ["契約期間", "歡迎洽詢"]
-          ],
-          footerCred: [
-            "宅地建物取引業 大阪府知事（1）第66017號",
-            "（公社）全日本不動產協會 會員",
-            "（公社）不動產保證協會 會員",
-            "〒540-0029 大阪市中央區本町橋6-21 Chambord 內本町302號室"
-          ]
-        },
-        "zh-Hans": {
-          title: "翰林齐家株式会社 — 买卖不是喧哗，而是建立。｜大阪不动产",
-          description: "翰林齐家株式会社 — 以大阪市内为中心，提供不动产买卖、租赁中介、不动产管理、投资物件提案与在日生活支持。",
-          text: {
-            ".skip": "跳至正文",
-            ".nav-brand-text b": "翰林齐家株式会社",
-            ".hero-eyebrow-jp": "大阪・中央区的不动产公司",
-            ".hero-lead": "在大阪这座城市，把人与人、人与住处的缘分稳稳连起来。<br />不动产买卖、租赁中介、管理，这里是翰林齐家株式会社。",
-            ".hero-vertical span": "翰林齐家株式会社 — 大阪・中央区",
-            ".section-head .section-jp": "理念",
-            ".philosophy .section-jp": "理念",
-            ".services .section-jp": "业务内容",
-            ".property .section-jp": "物件信息",
-            ".osaka .section-jp": "大阪这座城市",
-            ".contact .section-jp": "咨询联系",
-            ".services .section-note": "五项工作。每一项都不急躁，稳稳处理。",
-            ".osaka .section-note": "从走过、看过的街道开始。",
-            ".phil-quote-cap": "— 创业的信念",
-            "[data-featured-status]": "招租中 — NOW LEASING",
-            ".prop-title": "岩本公寓 屋顶空间与外墙广告",
-            ".prop-lead": "大阪市此花区，约80坪的屋顶。靠近天空，也可把建筑的一整面外墙作为展示。适合广告、拍摄与企划的起点。",
-            ".prop-note": "※ 205号室・301号室目前有人入住，暂停募集。空房预定请咨询。",
-            ".prop-info .btn span": "询问这个物件",
-            ".sv-cta-jp": "不知道该找哪个窗口时，<br />也请直接联系我们。",
-            ".sv-card--cta .btn span": "前往咨询",
-            ".contact-lead": "物件、住处、日本生活上的事情。<br />再小的问题，也欢迎告诉我们。",
-            ".c-card:nth-child(2) .c-sub": "用 ID 搜索加好友",
-            ".c-card:nth-child(3) .c-label": "WECHAT（微信）",
-            ".c-card:nth-child(3) .c-value": "翰林齐家",
-            ".c-card:nth-child(3) .c-sub": "以中文发布购房与租房指南",
-            ".c-card:nth-child(4) .c-sub": "用视频介绍大阪物件与生活",
-            ".contact-addr p": "〒540-0029 大阪市中央区本町桥6-21 Chambord 内本町302号室",
-            ".footer-mark": "翰林齐家",
-            ".footer-name": "翰林齐家株式会社<br /><i>HANLIN SAIKA CO., LTD.</i>",
-            ".footer-base p:first-child": "© 2026 翰林齐家株式会社",
-            ".resource-rail .resource-block:first-child h2": "外部链接",
-            ".resource-link--partner span": "未来都市开发",
-            ".resource-link--youtube span": "翰林齐家 YouTube",
-            ".resource-rail .resource-block:nth-child(2) h2": "微信服务号"
-          },
-          html: {
-            ".nav-links a:nth-child(1)": "<i>01</i>理念",
-            ".nav-links a:nth-child(2)": "<i>02</i>业务",
-            ".nav-links a:nth-child(3)": "<i>03</i>物件",
-            ".nav-links a:nth-child(4)": "<i>04</i>大阪",
-            ".nav-links a:nth-child(5)": "<i>05</i>公司概要",
-            ".nav-links a:nth-child(6)": "<i>06</i>公司沿革",
-            ".nav-links a:nth-child(7)": "<i>07</i>公告",
-            ".mnav nav a:nth-child(1)": "<em>〇一</em>理念<i>Philosophy</i>",
-            ".mnav nav a:nth-child(2)": "<em>〇二</em>业务<i>Services</i>",
-            ".mnav nav a:nth-child(3)": "<em>〇三</em>物件<i>Property</i>",
-            ".mnav nav a:nth-child(4)": "<em>〇四</em>大阪<i>Osaka</i>",
-            ".mnav nav a:nth-child(5)": "<em>〇五</em>公司概要<i>Profile</i>",
-            ".mnav nav a:nth-child(6)": "<em>〇六</em>公司沿革<i>History</i>",
-            ".mnav nav a:nth-child(7)": "<em>〇七</em>公告<i>News</i>",
-            ".nav-side .btn span": "咨询",
-            ".footer-links a:nth-child(1)": "理念",
-            ".footer-links a:nth-child(2)": "业务",
-            ".footer-links a:nth-child(3)": "物件",
-            ".footer-links a:nth-child(4)": "大阪",
-            ".footer-links a:nth-child(5)": "联系",
-            ".footer-links .footer-guide": "制作幕后（中文）→"
-          },
-          services: ["不动产买卖", "租赁中介", "不动产管理", "投资・收益物件", "在日生活支持"],
-          serviceDescriptions: [
-            "以大阪市内为中心，协助住宅与小规模物件买卖。价格、物件、手续流程，一起确认到能安心决定为止。",
-            "从整理希望条件，到看房与签约。住宅、店铺、事务所都会用容易理解的方式说明。",
-            "从入住应对、维修、签约到日常管理，与房东一起思考稳定、务实的管理方式。",
-            "整理地段、资料、管理状况与风险，提供能判断的材料，而不是只看表面的数字。",
-            "即使对语言与手续不安，也请放心。日本生活的开始，也能用中文商量。"
-          ],
-          heroTitleLines: ["买卖不是喧哗，", "而是建立。"],
-          philosophyLines: ["花费五年的岁月，", "学习语言，走进街道，", "把信任一点一滴，", "积累起来。"],
-          philosophyCopy: [
-            "这是一位中国人在定居日本后，用五年时间从零开始学习日语，并在大阪创立的不动产公司。",
-            "现在，我们以物件买卖与租赁为中心，仔细听取每一位客户的情况，诚实说明可以做到的事，也诚实说明做不到的事。",
-            "我们没有华丽的广告，也没有强势的营业。真正重要的，是在您眼前的每一段缘分中，安静而确实地面对。"
-          ],
-          quoteLines: ["买卖不是靠喊出来，", "而是靠信任建立起来。"],
-          contactLines: ["先从，", "聊一聊开始。"],
-          numbers: ["从日语零基础到创业的岁月", "宅建业许可 大阪府知事（1）第66017号", "招租中的屋顶空间（此花区）", "日语与中文（简体字・繁体字）对应"],
-          propertySpecs: [
-            ["所在地", "大阪市此花区春日出南"],
-            ["面积", "约80坪可使用空间"],
-            ["租金", "¥100,000 / 月"],
-            ["契约期间", "欢迎咨询"]
-          ],
-          footerCred: [
-            "宅地建物取引业 大阪府知事（1）第66017号",
-            "（公社）全日本不动产协会 会员",
-            "（公社）不动产保证协会 会员",
-            "〒540-0029 大阪市中央区本町桥6-21 Chambord 内本町302号室"
-          ]
-        }
-      };
-
-      const setContent = (selector, value, asHtml = false) => {
-        document.querySelectorAll(selector).forEach((node) => {
-          if (asHtml) node.innerHTML = value;
-          else node.innerHTML = value;
-        });
-      };
-
-      const applyLanguage = (lang) => {
-        const dict = dictionaries[lang];
-        if (!dict) return;
-        document.documentElement.lang = lang;
-        document.title = dict.title;
-        const meta = document.querySelector('meta[name="description"]');
-        if (meta) meta.setAttribute("content", dict.description);
-
-        Object.entries(dict.text).forEach(([selector, value]) => setContent(selector, value));
-        Object.entries(dict.html).forEach(([selector, value]) => setContent(selector, value, true));
-
-        document.querySelectorAll(".sv-card:not(.sv-card--cta)").forEach((card, index) => {
-          const heading = card.querySelector("h3");
-          const copy = card.querySelector("p:not(.sv-en)");
-          if (heading && dict.services[index]) heading.textContent = dict.services[index];
-          if (copy && dict.serviceDescriptions[index]) copy.textContent = dict.serviceDescriptions[index];
-        });
-
-        document.querySelectorAll(".hero-title .ht-inner").forEach((line, index) => {
-          if (dict.heroTitleLines[index]) line.textContent = dict.heroTitleLines[index];
-        });
-        const heroTitle = document.querySelector(".hero-title");
-        if (heroTitle && dict.heroTitleLines) heroTitle.setAttribute("aria-label", dict.heroTitleLines.join(""));
-        document.querySelectorAll(".phil-statement .rl-inner").forEach((line, index) => {
-          if (dict.philosophyLines[index]) line.textContent = dict.philosophyLines[index];
-        });
-        document.querySelectorAll(".phil-copy p").forEach((paragraph, index) => {
-          if (dict.philosophyCopy[index]) paragraph.textContent = dict.philosophyCopy[index];
-        });
-        document.querySelectorAll(".phil-quote-vertical p").forEach((line, index) => {
-          if (dict.quoteLines[index]) line.textContent = dict.quoteLines[index];
-        });
-        document.querySelectorAll(".contact-big .rl-inner").forEach((line, index) => {
-          if (dict.contactLines[index]) line.textContent = dict.contactLines[index];
-        });
-        document.querySelectorAll(".num-cap").forEach((item, index) => {
-          if (dict.numbers[index]) item.textContent = dict.numbers[index];
-        });
-        document.querySelectorAll(".prop-specs > div").forEach((row, index) => {
-          if (!dict.propertySpecs[index]) return;
-          const [term, detail] = dict.propertySpecs[index];
-          const dt = row.querySelector("dt");
-          const dd = row.querySelector("dd");
-          if (dt) dt.textContent = term;
-          if (dd) dd.innerHTML = detail;
-        });
-        document.querySelectorAll(".footer-cred li").forEach((item, index) => {
-          if (dict.footerCred[index]) item.textContent = dict.footerCred[index];
-        });
-
-        document.querySelectorAll("[data-lang-button]").forEach((button) => {
-          const active = button.dataset.langButton === lang;
-          button.classList.toggle("is-active", active);
-          button.setAttribute("aria-pressed", String(active));
-        });
-        document.querySelectorAll("[data-company-link]").forEach((link) => {
-          const url = new URL(link.href);
-          url.searchParams.set("lang", lang);
-          link.href = url.href;
-        });
-        document.dispatchEvent(new Event("site-language-change"));
-      };
-
-      document.querySelectorAll("[data-lang-button]").forEach((button) => {
-        button.setAttribute("aria-pressed", "false");
-        button.addEventListener("click", () => applyLanguage(button.dataset.langButton));
-      });
-      const requestedLanguage = new URLSearchParams(location.search).get("lang");
-      if (requestedLanguage === "zh-Hant" || requestedLanguage === "zh-Hans") applyLanguage(requestedLanguage);
-    })();
-  </script>
-  <script>
-    (() => {
-      const rail = document.getElementById("resourceRail");
-      if (!rail) return;
-
-      const dragHandle = rail.querySelector(".resource-drag");
-      const toggle = rail.querySelector("[data-resource-toggle]");
-      const positionKey = "hanlinResourceRailPosition";
-      const collapsedKey = "hanlinResourceRailCollapsed";
-      let dragState = null;
-
-      const readStorage = (key) => {
-        try { return window.localStorage.getItem(key); }
-        catch (_) { return null; }
-      };
-      const writeStorage = (key, value) => {
-        try { window.localStorage.setItem(key, value); }
-        catch (_) {}
-      };
-      const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
-      const getBounds = () => {
-        const rect = rail.getBoundingClientRect();
-        return {
-          width: rect.width || 58,
-          height: rect.height || 58,
-          maxLeft: Math.max(8, window.innerWidth - (rect.width || 58) - 8),
-          maxTop: Math.max(74, window.innerHeight - (rect.height || 58) - 8)
-        };
-      };
-      const placeRail = (left, top) => {
-        const bounds = getBounds();
-        const nextLeft = clamp(left, 8, bounds.maxLeft);
-        const nextTop = clamp(top, 74, bounds.maxTop);
-        rail.style.left = `${Math.round(nextLeft)}px`;
-        rail.style.top = `${Math.round(nextTop)}px`;
-        rail.style.right = "auto";
-        return { left: Math.round(nextLeft), top: Math.round(nextTop) };
-      };
-      const saveCurrentPosition = () => {
-        const rect = rail.getBoundingClientRect();
-        const position = placeRail(rect.left, rect.top);
-        writeStorage(positionKey, JSON.stringify(position));
-      };
-      const setCollapsed = (collapsed) => {
-        rail.classList.toggle("is-collapsed", collapsed);
-        if (toggle) {
-          toggle.setAttribute("aria-expanded", String(!collapsed));
-          toggle.textContent = collapsed ? "展开" : "折叠";
-          toggle.setAttribute("aria-label", collapsed ? "展开右側リンク" : "折りたたむ右側リンク");
-        }
-        writeStorage(collapsedKey, collapsed ? "1" : "0");
-        requestAnimationFrame(saveCurrentPosition);
-      };
-
-      const savedPosition = readStorage(positionKey);
-      if (savedPosition) {
-        try {
-          const position = JSON.parse(savedPosition);
-          if (Number.isFinite(position.left) && Number.isFinite(position.top)) {
-            requestAnimationFrame(() => placeRail(position.left, position.top));
-          }
-        } catch (_) {}
-      }
-      const savedCollapsed = readStorage(collapsedKey);
-      const defaultCollapsed = window.matchMedia("(max-width: 1100px)").matches;
-      setCollapsed(savedCollapsed == null ? defaultCollapsed : savedCollapsed === "1");
-
-      if (toggle) {
-        toggle.addEventListener("click", () => {
-          setCollapsed(!rail.classList.contains("is-collapsed"));
-        });
-      }
-
-      if (dragHandle) {
-        dragHandle.addEventListener("pointerdown", (event) => {
-          if (event.button !== 0 && event.pointerType === "mouse") return;
-          const rect = rail.getBoundingClientRect();
-          dragState = {
-            pointerId: event.pointerId,
-            offsetX: event.clientX - rect.left,
-            offsetY: event.clientY - rect.top
-          };
-          rail.classList.add("is-dragging");
-          dragHandle.setPointerCapture?.(event.pointerId);
-          event.preventDefault();
-        });
-      }
-
-      window.addEventListener("pointermove", (event) => {
-        if (!dragState || event.pointerId !== dragState.pointerId) return;
-        placeRail(event.clientX - dragState.offsetX, event.clientY - dragState.offsetY);
-      });
-      window.addEventListener("pointerup", (event) => {
-        if (!dragState || event.pointerId !== dragState.pointerId) return;
-        dragState = null;
-        rail.classList.remove("is-dragging");
-        saveCurrentPosition();
-      });
-      window.addEventListener("resize", saveCurrentPosition);
-    })();
-  </script>
-  <script type="module" src="/site/assets/js/city.js"></script>
-  <script type="module" src="/site/assets/js/main.js"></script>
-  <script type="module" src="site/assets/js/site-content.js"></script>
+  <dialog class="viewer" id="viewer" aria-label="画像" data-i18n-attr="aria-label:viewerLabel">
+    <div class="viewer-bar">
+      <p class="viewer-count" aria-live="polite"></p>
+      <a class="viewer-open" href="#" target="_blank" rel="noopener"><span data-i18n="openOriginal">元の画像を開く</span><svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+      <button class="viewer-close" type="button" aria-label="閉じる" data-i18n-attr="aria-label:close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2 2 14"/></svg></button>
+    </div>
+    <figure class="viewer-fig"><img alt=""></figure>
+    <button class="viewer-nav viewer-prev" type="button" aria-label="前の画像" data-i18n-attr="aria-label:prev"><svg viewBox="0 0 10 16" aria-hidden="true"><path d="M8 1 1 8l7 7"/></svg></button>
+    <button class="viewer-nav viewer-next" type="button" aria-label="次の画像" data-i18n-attr="aria-label:next"><svg viewBox="0 0 10 16" aria-hidden="true"><path d="m2 1 7 7-7 7"/></svg></button>
+  </dialog>
+  <p class="toast" role="status" aria-live="polite"></p>
 </body>
 </html>
