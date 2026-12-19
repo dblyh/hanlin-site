@@ -6,6 +6,13 @@ media:
     extensions: [jpg, jpeg, png, webp]
     maxsize: 3MB
     rename: safe
+  - name: news-images
+    label: お知らせ画像
+    input: site/assets/img/news
+    output: /site/assets/img/news
+    extensions: [jpg, jpeg, png, webp]
+    maxsize: 3MB
+    rename: safe
   - name: resident-pdfs
     label: 入居者向け添付PDF（公開用）
     input: residents/attachments
@@ -72,6 +79,12 @@ content:
             required: true
             options: { format: yyyy-MM-dd }
           - { name: body, label: 本文, type: text, required: true }
+          - name: image
+            label: 画像（任意）
+            type: image
+            description: "会社概要ページのお知らせ本文の上に表示されます。公開してよい画像のみ追加してください。"
+            options: { media: news-images }
+          - { name: imageAlt, label: 画像の説明（任意）, type: string, description: "画像が見られない方向けの説明文。空欄の場合は見出しを使います。" }
           - { name: businessAreas, label: 事業分野（任意）, type: string, list: true }
           - { name: published, label: サイトに表示, type: boolean, default: false }
   - name: resident-notices

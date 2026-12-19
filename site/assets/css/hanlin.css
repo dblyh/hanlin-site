@@ -911,6 +911,9 @@ table { border-collapse: collapse; }
 .news-article:first-of-type { border-top: 1px solid var(--line-strong); }
 .news-article time { font-family: var(--serif); font-size: 14.5px; letter-spacing: 0.08em; color: var(--text-3); }
 .news-article h3 { margin: 8px 0 14px; font-family: var(--serif); font-weight: 600; font-size: clamp(20px, 2vw, 25px); line-height: 1.6; letter-spacing: 0.06em; color: var(--ai); }
+.news-figure { margin: 4px 0 22px; max-width: 480px; }
+.news-figure a { display: block; }
+.news-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 .news-body { white-space: pre-line; color: var(--text); font-size: 15.5px; }
 .news-areas { margin-top: 24px; width: 100%; max-width: 640px; border: 1px solid var(--line-strong); font-size: 15px; }
 .news-areas th { padding: 10px 18px; text-align: left; background: var(--kinari-2); font-weight: 500; font-size: 13.5px; letter-spacing: 0.1em; color: var(--text-2); }

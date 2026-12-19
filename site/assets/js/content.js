@@ -4,6 +4,7 @@ import { t, getLang, onLangChange, langHref } from "./i18n.js";
 
 const CONTENT_DIR = new URL("../../../content/", import.meta.url);
 const PHOTO_DIR = "/site/assets/img/properties/";
+const NEWS_IMG_DIR = "/site/assets/img/news/";
 const MAIL = "hanlin@hanlin.jp";
 const TEL = "tel:0676505103";
 const DAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
@@ -163,6 +164,18 @@ function renderNewsPill(a, data) {
   a.hidden = false;
 }
 
+// optional image picked in Pages CMS; only files from our own news image folder are shown
+function newsFigure(entry) {
+  const url = localImage(entry.image, NEWS_IMG_DIR);
+  if (!url) return null;
+  const alt = str(entry.imageAlt) || str(entry.title);
+  const img = h("img", { src: url, alt, loading: "lazy", decoding: "async" });
+  const figure = h("figure", { class: "news-figure" },
+    h("a", { href: url, target: "_blank", rel: "noopener" }, img));
+  img.addEventListener("error", () => figure.remove(), { once: true });
+  return figure;
+}
+
 function renderNewsFull(box, data) {
   const items = newsItems(data);
   const nodes = [];
@@ -172,6 +185,7 @@ function renderNewsFull(box, data) {
     const article = h("article", { class: "news-article", id: e.id, lang: "ja" },
       timeEl(e.date),
       h("h3", { text: str(e.title) }),
+      newsFigure(e),
       str(e.body) ? h("p", { class: "news-body", text: str(e.body) }) : null);
     const areas = Array.isArray(e.businessAreas) ? e.businessAreas.map(str).filter(Boolean) : [];
     if (areas.length) {
@@ -252,14 +266,20 @@ function renderHours(data) {
 }
 
 /* ---------- properties ---------- */
+// a same-origin jpg/png/webp path inside `dir`, or "" for anything else
+function localImage(path, dir) {
+  if (typeof path !== "string" || !path.startsWith(dir)) return "";
+  const url = new URL(path, location.href);
+  return url.origin === location.origin && url.pathname.startsWith(dir) &&
+    /\.(?:jpe?g|png|webp)$/i.test(url.pathname) && !url.search && !url.hash ? url.pathname : "";
+}
+
 function photoUrls(entry) {
   if (!Array.isArray(entry.photos)) return [];
   const urls = new Set();
   for (const path of entry.photos) {
-    if (typeof path !== "string" || !path.startsWith(PHOTO_DIR)) continue;
-    const url = new URL(path, location.href);
-    if (url.origin === location.origin && url.pathname.startsWith(PHOTO_DIR) &&
-        /\.(?:jpe?g|png|webp)$/i.test(url.pathname) && !url.search && !url.hash) urls.add(url.pathname);
+    const url = localImage(path, PHOTO_DIR);
+    if (url) urls.add(url);
   }
   return [...urls].slice(0, 8);
 }
